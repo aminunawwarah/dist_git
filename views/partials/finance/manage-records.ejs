@@ -1,0 +1,116 @@
+<p class="interface-title">Manage Records</p>
+<div class="manage-record-tabs">
+    <p class="manage-record-tab selected-option">Add</p>
+    <p class="manage-record-tab">Delete</p>
+    <p class="manage-record-tab">Deleted</p>
+</div>
+<div class="sub-section manage-record-option">
+    <p class="interface-subtitle">Add a Record</p>
+    <div>
+        <p>Academic term</p>
+        <select id="payment-academic-term">
+            <option>First term</option>
+            <option>Second term</option>
+            <option>Third term</option>
+        </select>
+    </div>
+    <div>
+        <p>Academic session</p>
+        <select id="payment-academic-session">
+            <option>2023-2024</option>
+            <option>2024-2025</option>
+            <option>2025-2026</option>
+        </select>
+    </div>
+    <div>
+        <label for="record-date-field">Date</label><br>
+        <div id="record-date-field" class="scroll-date"></div>
+    </div>
+    <div>
+        <label for="record-amount">Record amount</label><br>
+        <input id="record-amount" type="number" placeholder="The record amount...">
+    </div>
+    <div>
+        <p>Record type</p>
+        <select id="record-type-option">
+            <option>School expense</option>
+            <option>School fees</option>
+        </select>
+    </div>
+    <div class="student-class-area">
+        <p>Student class</p>
+        <select id="student-class-options">
+            <option>Select a class</option>
+            <option>Pre-nursery</option>
+            <option>Nursery 1</option>
+            <option>Nursery 2</option>
+            <option>Primary 1</option>
+            <option>Primary 2</option>
+            <option>Primary 3</option>
+            <option>Primary 4</option>
+            <option>Primary 5</option>
+            <option>Primary 6</option>
+        </select>
+    </div>
+    <div class="student-id-area">
+        <p>Student id</p>
+        <select id="payment-students-id">
+
+        </select>
+    </div>
+    <div class="payment-status">
+        <p>Payment status</p>
+        <select id="payment-status">
+            <option>Partial payment</option>
+            <option>Complete payment</option>
+        </select>
+    </div>
+    <div class="expense-purpose">
+        <label for="expense-purpose">Expense purpose</label><br>
+        <input id="expense-purpose" type="text" placeholder="The expense purpose in here...">
+    </div>
+    <button id="submit-record-button">Submit Record</button>
+</div>
+<div class="sub-section manage-record-option">
+    <p class="interface-subtitle">Delete a Record from List</p>
+    <div>
+        <label for="delete-record-id">Record ID</label><br>
+        <input id="delete-record-id" type="text" placeholder="The record ID in here...">
+    </div>
+    <button id="delete-record-from-list">Delete Record</button>
+</div>
+<div class="sub-section manage-record-option">
+    <p class="interface-subtitle">Deleted Records</p>
+    <% if (deletedRecords.length < 1) { %>
+        <p>No deleted record is available.</p>
+    <% } else { %>
+        <table class="deleted-records-table">
+            <thead>
+                <th>Record ID</th>
+                <th class="center">Amount</th>
+                <th class="center">Date Deleted</th>
+                <th class="center">More</th>
+            </thead>
+            <tbody>
+                <% deletedRecords.forEach(rec => { %>
+                    <tr>
+                        <td><%= rec.id %></td>
+                        <td class="center"><%= rec.amount %></td>
+                        <td class="center"><%= rec.dateDeleted %></td>
+                        <td class="center"><i id="<%= rec.id %>" class="fas fa-trash table-icon delete-record-icon"></i></td>
+                    </tr>
+                <% }) %>
+            </tbody>
+        </table>
+        <div class="deleted-records-boxes">
+            <% deletedRecords.forEach(rec => { %>
+                <div class="deleted-record-box">
+                    <p>Record ID: <%= rec.id %></td>
+                    <p>Amount<%= rec.amount %></td>
+                    <p>Deleted on: <%= rec.dateDeleted %></td>
+                    <p><i id="<%= rec.id %>" class="fas fa-trash table-icon delete-record-icon"></i></td>
+                </div>
+            <% }) %>
+        </div>
+    <% } %>
+</div>

@@ -1,0 +1,65 @@
+<div class="field-section users-management-option">
+    <p class="form-title">Register a Parent</p>
+    <div>
+        <label for="username">Enter the parent name</label><br>
+        <input id="username" type="text" placeholder="The parent name...">
+    </div>
+    <div>
+        <label for="email">Enter the parent email</label><br>
+        <input id="email" type="text" placeholder="The parent email...">
+    </div>
+    <div>
+        <label for="password">Create a password for the parent</label><br>
+        <input id="password" type="password" placeholder="The parent password...">
+    </div>
+    <div>
+        <label for="confirm-password">Confirm the password</label><br>
+        <input id="confirm-password" type="password" placeholder="Confirm the parent password...">
+    </div>
+    <div>
+        <label for="phone-number">Enter the parent phone number</label><br>
+        <input id="phone-number" type="number" placeholder="The parent phone number...">
+    </div>
+    <div>
+        <label for="address">Enter the parent address</label><br>
+        <input id="address" type="text" placeholder="The parent address...">
+    </div>
+    <button class="register-user">Register Parent</button>
+    <p class="form-title">Update Parent Information</p>
+    <% if (parents.length < 1) { %>
+        <p class="description-text">No parent is registered.</p>
+    <% } else { %>
+        <div>
+            <label for="update-parent-names-list">Select the parent name</label><br>
+            <select name="" id="update-parent-names-list">
+                <% parents.forEach(parent => { %>
+                    <option><%= parent %></option>
+                <% }) %>
+            </select>
+        </div>
+        <button id="obtain-parent-information-button">Obtain Information</button>
+        <div class="update-parent-information-area">
+            <div>
+                <label for="current-parent-username">Current parent username</label><br>
+                <input id="current-parent-username" type="text" placeholder="" value="">
+            </div>
+            <div>
+                <label for="current-parent-password">Current parent password</label><br>
+                <input type="text" id="current-parent-password" value="" placeholder="">
+            </div>
+            <div>
+                <label for="current-parent-email">Current parent email</label><br>
+                <input type="email" id="current-parent-email" value="" placeholder="">
+            </div>
+            <div>
+                <label for="current-parent-address">Current parent address</label><br>
+                <input type="text" id="current-parent-address" value="" placeholder="">
+            </div>
+            <div>
+                <label for="current-parent-phone">Current parent phone</label><br>
+                <input type="number" id="current-parent-phone" value="" placeholder="">
+            </div>
+            <button id="update-parent-information-button">Update Information</button>
+        </div>
+    <% } %>
+</div>

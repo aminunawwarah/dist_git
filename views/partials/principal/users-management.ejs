@@ -1,0 +1,16 @@
+<div class="detail-box">
+    <i class="fas fa-times icon close-detail-box"></i>
+    <p class="box-title">Users Management</p>
+    <div class="content">
+        <div class="tab-options users-management-tabs">
+            <div class="tab-option users-management-tab selected-option">Parent</div>
+            <div class="tab-option users-management-tab">Staff</div>
+            <div class="tab-option users-management-tab">View</div>
+            <div class="tab-option users-management-tab">Remove</div>
+        </div>
+        <%- include('user-registrations/parents-registrations.ejs') %>
+        <%- include('user-registrations/staff-registrations.ejs') %>
+        <%- include('user-registrations/view-user-information.ejs') %>
+        <%- include('user-registrations/remove-user.ejs') %>
+    </div>
+</div>

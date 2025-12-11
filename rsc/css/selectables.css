@@ -1,0 +1,118 @@
+.manage-user-selectables,
+.manage-students-selectables,
+.subjects-selectables,
+.classes-options,
+.test-tabs,
+.exams-tabs,
+.messages-tab,
+.announcement-tabs,
+.timetable-tabs,
+.children-tabs,
+.message-tabs,
+.record-tabs,
+.manage-record-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    background: var(--gray-color);
+    padding: 0.4rem
+}
+
+.selectable-option,
+.manage-students-selectable,
+.subject-selectable,
+.class-option-tab,
+.test-tab,
+.exams-tab,
+.message-tab,
+.announcement-tab,
+.timetable-tab,
+.children-tab,
+.message-tab,
+.record-tab,
+.manage-record-tab {
+    padding: 0.4rem 1rem;
+    min-width: 9rem;
+    background: #bf89c5;
+    color: #FFFFFF;
+    text-align: center;
+    border-radius: 0.4rem;
+    transition: 0.5s ease all;
+    cursor: pointer;
+}
+
+.selectable,
+.students-selectable,
+.subjects-area,
+.class-option,
+.test-option,
+.exams-option,
+.messages-option,
+.announcement-option,
+.timetable-option,
+.children-option,
+.message-option,
+.record-option,
+.manage-record-option {
+    display: none;
+}
+
+.selectable-option:hover,
+.manage-students-selectable:hover,
+.test-tab:hover,
+.exams-tab:hover,
+.message-tab:hover,
+.announcement-tab:hover,
+.timetable-tab:hover,
+.children-tab:hover,
+.class-option-tab:hover,
+.message-tab:hover,
+.record-tab:hover,
+.manage-record-tab:hover {
+    background: var(--secondary-color);
+}
+
+.selected-option {
+    background: var(--secondary-color);
+}
+
+@media screen and (max-width: 900px) {
+    .manage-user-selectables,
+    .manage-students-selectables,
+    .subjects-selectables,
+    .classes-options,
+    .test-tabs,
+    .exams-tabs,
+    .messages-tab,
+    .announcement-tabs,
+    .timetable-tabs,
+    .children-tabs,
+    .message-tabs,
+    .record-tabs,
+    .manage-record-tabs {
+        padding: 0.5rem;
+        display: grid;
+        gap: 1rem;
+        grid-template-columns: repeat(2, auto);
+        grid-template-rows: repeat(2, auto);
+        border-radius: 0.3rem;
+    }
+
+    .selectable-option,
+    .manage-students-selectable,
+    .subject-selectable,
+    .class-option-tab,
+    .test-tab,
+    .exams-tab,
+    .message-tab,
+    .announcement-tab,
+    .timetable-tab,
+    .children-tab,
+    .message-tab,
+    .record-tab,
+    .manage-record-tab {
+        padding: 0.2rem 0.6rem;
+        width: auto;
+        border-radius: 0.2rem;
+    }
+}

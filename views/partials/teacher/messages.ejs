@@ -1,0 +1,18 @@
+<div class="detail-box">
+    <i class="fas fa-times icon close-detail-box"></i>
+    <p class="box-title">Messages</p>
+    <div class="content">
+        <div class="messages">
+            <% if (messages.length < 1) { %>
+                <p class="description-text">No messages to show.</p>
+            <% } else {
+                messages.forEach(message => { %>
+                    <div class="message">
+                        <p class="message-date"><%= message.date %></p>
+                        <p class="message-content"><%= message.message %></p>
+                    </div>
+                <% })
+            }%>
+        </div>
+    </div>
+</div>

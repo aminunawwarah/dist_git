@@ -1,0 +1,26 @@
+<div class="detail-box">
+    <i class="fas fa-times icon close-detail-box"></i>
+    <p class="box-title">Classes</p>
+    <div class="content">
+        <div class="classes">
+            <% if (classes.length < 1) { %>
+                <p class="description-text">There are no classes to show.</p>
+            <% } else {
+                classes.forEach(className => { %>
+                    <div class="class-box">
+                        <p class="fas fa-school file-icon"></p>
+                        <p class="class-name"><%= className %></p>
+                    </div>
+                <% })
+            } %>
+        </div>
+        <div class="class-information">
+            <div class="class-info form-title"></div>
+            <p class="description-text number-of-students"></p>
+            <div class="class-students">
+
+            </div>
+            <button class="close-class-information">Close Information</button>
+        </div>
+    </div>
+</div>

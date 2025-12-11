@@ -1,0 +1,38 @@
+<div class="form-section test-option">
+    <p class="form-title">Delete Assessment</p>
+    <% if (testStudentNames.length < 1) { %>
+        <p class="description-text">No test is available.</p>
+    <% } else { %>
+        <div>
+            <label for="delete-assessment-student-name">Available names</label>
+            <select id="delete-assessment-student-name">
+                <% testStudentNames.forEach(studentName => { %>
+                    <option><%= studentName %></option>
+                <% }) %>
+            </select>
+        </div>
+        <div>
+            <label for="deletion-assessment-term">Select the academic term</label>
+            <select id="deletion-assessment-term" value="First Term">
+                <option>First Term</option>
+                <option>Second Term</option>
+                <option>Third Term</option>
+            </select>
+        </div>
+        <div>
+            <label for="deletion-assessment-session">Select the academic session</label>
+            <select id="deletion-assessment-session" value="2024-2025">
+                <option>2024-2025</option>
+                <option>2026-2027</option>
+            </select>
+        </div>
+        <div>
+            <label for="deletion-assessment-type">Select the assessment</label>
+            <select id="deletion-assessment-type">
+                <option>First CA</option>
+                <option>Second CA</option>
+            </select>
+        </div>
+        <button id="delete-assessment-button">Delete Assessment</button>
+    <% } %>
+</div>

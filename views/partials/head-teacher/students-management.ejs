@@ -1,0 +1,121 @@
+<div class="detail-box">
+    <i class="fas fa-times icon close-detail-box"></i>
+    <p class="box-title">Students Management</p>
+    <div class="content">
+        <div class="tab-options students-management-tabs">
+            <div class="tab-option students-management-tab selected-option">Register</div>
+            <div class="tab-option students-management-tab">Remove</div>
+            <div class="tab-option students-management-tab">Update</div>
+            <div class="tab-option students-management-tab">View</div>
+        </div>
+        <div class="field-section students-management-option">
+            <p class="form-title">Register a New Student</p>
+            <div>
+                <label for="class-admitted">Select the class</label>
+                <select id="class-admitted" value="Pre-nursery">
+                    <option>Pre-nursery</option>
+                    <option>Nursery 1</option>
+                    <option>Nursery 2</option>
+                    <option>Basic 1</option>
+                    <option>Basic 2</option>
+                    <option>Basic 3</option>
+                    <option>Basic 4</option>
+                    <option>Basic 5</option>
+                </select>
+            </div>
+            <div>
+                <label for="student-fullname">Enter the student fullname</label><br>
+                <input id="student-fullname" type="text" placeholder="The student name in here...">
+            </div>
+            <div>
+                <label for="student-parent-name">Select the student parent name</label><br>
+                <select name="" id="student-parent-name">
+                    <% parents.forEach(parent => { %>
+                        <option><%= parent %></option>
+                    <% }) %>
+                </select>
+            </div>
+            <div>
+                <label for="student-admission-date">Enter the admission date</label><br>
+                <div id="student-admission-date"></div>
+            </div>
+            <button class="register-student">Register Student</button>
+        </div>
+        <div class="field-section students-management-option">
+            <p class="form-title">Remove a Student</p>
+            <div>
+                <label for="removal-student-class">Select the student's class</label>
+                <select id="removal-student-class" value="Pre-nursery">
+                    <option>Pre-nursery</option>
+                    <option>Nursery 1</option>
+                    <option>Nursery 2</option>
+                    <option>Basic 1</option>
+                    <option>Basic 2</option>
+                    <option>Basic 3</option>
+                    <option>Basic 4</option>
+                    <option>Basic 5</option>
+                </select>
+            </div>
+            <div>
+                <label for="removal-student-fullname">Enter the student fullname</label><br>
+                <input id="removal-student-fullname" type="text" placeholder="The student name in here...">
+            </div>
+            <div>
+                <label for="removal-student-parent">Enter the student parent name</label><br>
+                <input id="removal-student-parent" type="text" placeholder="The student parent name in here...">
+            </div>
+            <button class="removal-student-button">Remove Student</button>
+        </div>
+        <div class="field-section students-management-option">
+            <p class="form-title">Update Student Class</p>
+            <div>
+                <label for="update-student-name">Enter the student name</label>
+                <input id="update-student-name" type="text" placeholder="The student name in here...">
+            </div>
+            <div>
+                <label for="previous-class">Select the student's previous class</label>
+                <select id="previous-class" value="Pre-nursery">
+                    <option>Pre-nursery</option>
+                    <option>Nursery 1</option>
+                    <option>Nursery 2</option>
+                    <option>Basic 1</option>
+                    <option>Basic 2</option>
+                    <option>Basic 3</option>
+                    <option>Basic 4</option>
+                    <option>Basic 5</option>
+                </select>
+            </div>
+            <div>
+                <label for="new-class">Select the student's new class</label>
+                <select id="new-class" value="Pre-nursery">
+                    <option>Pre-nursery</option>
+                    <option>Nursery 1</option>
+                    <option>Nursery 2</option>
+                    <option>Basic 1</option>
+                    <option>Basic 2</option>
+                    <option>Basic 3</option>
+                    <option>Basic 4</option>
+                    <option>Basic 5</option>
+                </select>
+            </div>
+            <button class="update-student-button">Update Information</button>
+        </div>
+        <div class="field-section students-management-option">
+            <p class="form-title">View Student Information</p>
+            <div>
+                <label for="info-student-name">Enter the student name</label><br>
+                <input id="info-student-name" type="text" placeholder="The student name in here...">
+            </div>
+            <button class="view-student-info-button">View Information</button>
+            <div class="student-information-box">
+                <p class="field-section-title" style="margin-bottom: 1rem;">Student Information</p>
+                <div>
+                    <p class="description-text student-name-text student-name"></p>
+                    <p class="description-text student-parent-text student-name"></p>
+                    <p class="description-text student-class-text"></p>
+                    <p class="description-text student-addmission-text"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

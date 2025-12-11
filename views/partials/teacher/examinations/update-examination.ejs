@@ -1,0 +1,65 @@
+<div class="form-section examination-option">
+    <p class="form-title">Update Examination</p>
+    <% if (classStudents.length < 1) { %>
+        <p class="description-text">No result is available.</p>
+    <% } else { %>
+        <div>
+            <p class="description-text">Available names</p>
+            <select id="update-result-student-names">
+                <% classStudents.forEach(studentName => { %>
+                    <option><%= studentName %></option>
+                <% }) %>
+            </select>
+        </div>
+        <div>
+            <p class="description-text">Academic session</p>
+            <select id="update-result-academic-session">
+                <option>2024-2025</option>
+                <option>2025-2026</option>
+                <option>2026-2027</option>
+                <option>2027-2028</option>
+            </select>
+        </div>
+        <div>
+            <p class="description-text">Academic term</p>
+            <select id="update-result-academic-term">
+                <option>First Term</option>
+                <option>Second Term</option>
+                <option>Third Term</option>
+            </select>
+        </div>
+        <button id="update-fetch-result">Fetch Result</button>
+        <div class="update-result-area">
+            <p class="form-title">Basic Information</p>
+            <div>
+                <p class="description-text">Student name: <b style="text-transform: capitalize;" class="update-student-name description-text"></b></p>
+                <p class="description-text">Academic session: <b class="update-academic-session-text description-text"></b></p>
+                <p class="description-text">Academic term: <b style="text-transform: capitalize;" class="update-academic-term-text description-text"></b></p>
+            </div>
+            <div>
+                <p class="description-text">Vacation date</p>
+                <div id="update-result-vacation"></div>
+            </div>
+            <div>
+                <p class="description-text">Resumption date</p>
+                <div id="update-result-resumption"></div>
+            </div>
+            <p class="form-title">Subjects and Scores</p>
+            <div class="update-examination-subjects-area">
+
+            </div>
+            <p class="form-title">Comments</p>
+            <div>
+                <p class="description-text">Examination comment</p>
+                <select id="update-comments">
+                    <option>An excellent performance. Keep it up. Put more efforts next term.</option>
+                    <option>A good result. Work harder for a better performance.</option>
+                    <option>An impresessive result. Aim for further improvement next term.</option>
+                    <option>Your exam result is below expectation. Strengthen your areas for improvement.</option>
+                    <option>Your examination performance needs improvement. Work harder next term.</option>
+                </select>
+            </div>
+            <button id="update-examination-button">Update Examination</button>
+        </div>
+    <% } %>
+</div>

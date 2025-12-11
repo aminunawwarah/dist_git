@@ -1,0 +1,143 @@
+@font-face {
+    font-family: Quardratic;
+    src: url('quardratic.ttf');
+}
+
+.scroll-date {
+    font-size: 19px;
+    font-family: Quardratic, 'Segoe UI';
+}
+
+.date-input {
+    outline: none;
+    border: 1px solid #404040;
+    border-radius: 0.4rem;
+    font-family: 0.9rem;
+    color: #404040;
+    padding: 0.5rem;
+    cursor: pointer;
+}
+
+.scroll-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #000000DE;
+    transition: 0.5s ease all;
+    z-index: -1;
+    opacity: 0;
+}
+
+.scrolls {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 25rem;
+}
+
+.scroll-boxes,
+.boxes {
+    display: flex;
+    justify-content: space-between;
+    column-gap: 1rem;
+    padding: 1rem;
+}
+
+.days,
+.months,
+.years {
+    visibility: hidden;
+    height: 6rem;
+    overflow: scroll;
+    transition: 0.5s ease all;
+    opacity: 0;
+}
+
+.day-number,
+.month-number,
+.year-number {
+    width: 4rem;
+    height: 4rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #E7E7E7;
+    color: #220077;
+    font-size: 1.4rem;
+    transition: 0.5s ease all;
+    font-family: Quardratic, 'Segoe UI';
+    cursor: pointer;
+    border-radius: 0;
+    margin-bottom: 1rem;
+}
+
+.year-number {
+    width: 6rem;
+}
+
+.day-number:hover,
+.month-number:hover,
+.year-number:hover {
+    background: #220077;
+    color: #E7E7E7;
+}
+
+.boxes {
+    padding: 0;
+}
+
+.boxes-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 10rem;
+    gap: 1rem;
+    padding: 1rem;
+}
+
+.boxes-container button {
+    outline: none;
+    border: none;
+    width: 100%;
+    background: #220077;
+    color: #E7E7E7;
+    font-family: Quardratic, 'Segoe UI';
+    font-size: 0.9rem;
+    padding: 0.5rem;
+    transition: 0.5s ease all;
+    cursor: pointer;
+    border-radius: 0;
+}
+
+.boxes-container button:hover {
+    background: #E7E7E7;
+    color: #220077;
+}
+
+.boxes-container-overlay {
+    position: fixed;
+    width: 100vw;
+    height: 100vh;
+    top: 0;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #07001694;
+    z-index: -1;
+    opacity: 0;
+    transition: 0.5s ease all;
+}
+
+@media screen and (max-width: 600px) {
+    .days::-webkit-scrollbar,
+    .months::-webkit-scrollbar,
+    .years::-webkit-scrollbar {
+        display: none;
+    }
+}

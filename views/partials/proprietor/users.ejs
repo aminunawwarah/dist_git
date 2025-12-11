@@ -1,0 +1,48 @@
+<div class="detail-box">
+    <i class="fas fa-times icon close-detail-box"></i>
+    <p class="box-title">Users</p>
+    <div class="content">
+        <p class="description-text">This is where you can view the information of the registered
+        users on this site.
+        </p>
+        <div class="tab-options users-tabs">
+            <p class="tab-option users-tab selected-option">Staff</p>
+            <p class="tab-option users-tab">Parents</p>
+        </div>
+        <div class="field-section users-option">
+            <p class="form-title">All Staff</p>
+            <% if (staff.length < 1) { %>
+                <p class="description-text">There are no registered staff.</p>
+            <% } else {
+                staff.forEach(member => { %>
+                    <div class="member">
+                        <div>
+                            <p class="info-title">Information About <%= member.username %></p>
+                            <p class="description-text" >Class assigned to: <%= member.staffClass %></p>
+                            <p class="description-text">Phone number: <%= member.phone %></p>
+                            <p class="description-text">Email: <%= member.email %></p>
+                            <p class="description-text">Home address: <%= member.address %></p>
+                        </div>
+                    </div>
+                <% })
+            } %>
+        </div>
+        <div class="field-section users-option">
+            <p class="form-title">All Parents</p>
+            <% if (parents.length < 1) { %>
+                <p class="description-text">There are no parents or staff.</p>
+            <% } else {
+                parents.forEach(parent => { %>
+                    <div class="member">
+                        <p class="info-title">Information About <%= parent.username %></p>
+                        <div>
+                            <p class="description-text">Phone: <%= parent.phone %></p>
+                            <p class="description-text">Email: <%= parent.email %></p>
+                            <p class="description-text">Home address: <%= parent.address %></p>
+                        </div>
+                    </div>
+                <% })
+            } %>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,64 @@
+<div class="form-section test-option">
+    <p class="form-title">Update Student Assessment</p>
+    <% if (classStudents.length < 1) { %>
+        <p class="description-test">No test is available.</p>
+    <% } else { %>
+        <div>
+            <label for="update-assessment-student-name">Available names</label>
+            <select id="update-assessment-student-name">
+                <% classStudents.forEach(studentName => { %>
+                    <option><%= studentName %></option>
+                <% }) %>
+            </select>
+        </div>
+        <div>
+            <label for="update-assessment-term">Select the academic term</label>
+            <select id="update-assessment-term" value="First Term">
+                <option>First Term</option>
+                <option>Second Term</option>
+                <option>Third Term</option>
+            </select>
+        </div>
+        <div>
+            <label for="update-assessment-session">Select the academic session</label>
+            <select id="update-assessment-session">
+                <option>2024-2025</option>
+                <option>2025-2026</option>
+                <option>2026-2027</option>
+                <option>2027-2028</option>
+                <option>2028-2029</option>
+            </select>
+        </div>
+        <div>
+            <label for="update-assessment-type">Select the assessment</label>
+            <select id="update-assessment-type" value="First CA">
+                <option>First CA</option>
+                <option>Second CA</option>
+            </select>
+        </div>
+        <button id="get-update-test-information-button">Fetch Assessment</button>
+        <div class="update-test-area">
+            <p class="form-title">Basic Information</p>
+            <div>
+                <p class="description-text">Student name: <b class="description-text update-test-student-name-text" style="text-transform: capitalize;"></b></p>
+                <p class="description-text">Test type: <b class="description-text update-test-type-text"></b></p>
+                <p class="description-text">Academic session: <b class="description-text update-test-academic-session-text"></b></p>
+                <p class="description-text">Academic term: <b class="description-text update-test-academic-term-text"></b></p>
+            </div>
+            <p class="form-title">Subjects and Scores</p>
+            <div class="update-test-scores">
+
+            </div>
+            <p class="form-title">Project</p>
+            <div>
+                <label for="update-project-title">Project title:</label><br>
+                <input type="text" id="update-project-title">
+            </div>
+            <div>
+                <label for="update-project-scpre">Project score:</label><br>
+                <input type="number" id="update-project-score">
+            </div>
+            <button id="update-test-button">Update</button>
+        </div>
+    <% } %>
+</div>

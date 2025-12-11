@@ -1,0 +1,129 @@
+@media screen and (max-width: 1080px) {
+    * {
+        font-size: 16px;
+    }
+
+    #dashboard-menu-full {
+        display: none;
+    }
+
+    #icons-menu {
+        display: flex;
+    }
+
+    #interface {
+        margin-left: 3rem;
+    }
+}
+
+@media screen and (max-width: 900px) {
+    * {
+        font-size: 15px;
+    }
+
+    .information-table {
+        overflow: scroll;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    #interface {
+        margin: 0;
+    }
+
+    #icons-menu {
+        display: none;
+    }
+
+    .calendar {
+        width: 100%;
+    }
+
+    .day,
+    .today,
+    .week-day {
+        padding: 0.2rem;
+        width: 3rem;
+        height: 3rem;
+        font-size: 0.8rem;
+        outline: none;
+    }
+
+    .interface-head {
+        justify-content: space-between;
+    }
+
+    .all-users-table,
+    .all-classes-table,
+    .class-students-list,
+    .fetch-test-details-area,
+    .examination-details-area,
+    .view-test-area,
+    .view-exam-area,
+    .children-table,
+    .students-list-table,
+    .deleted-records-table,
+    .view-record-table-area,
+    .days::-webkit-scrollbar,
+    .months::-webkit-scrollbar,
+    .years::-webkit-scrollbar {
+        display: none;
+    }
+
+    .all-users-boxes,
+    .all-classes-boxes,
+    .student-information-boxes,
+    .fetch-test-details-boxes,
+    .examination-details-boxes,
+    .children-boxes,
+    .view-record-boxes,
+    .deleted-records-boxes {
+        display: flex;
+    }
+
+    .menu-bars-icon {
+        display: inline;
+    }
+
+    .user-box,
+    .class-box,
+    .student-information-box,
+    .child-box,
+    .record-box,
+    .deleted-record-box {
+        width: 100%;
+        padding: 0.5rem;
+        background: #E9B2E9;
+        border-radius: 0.5rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .user-information-head,
+    .student-information-head {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .calendar-section,
+    .child-box,
+    .deleted-record-box {
+        flex-direction: column;
+        gap: 1rem;
+        justify-content: flex-start;
+    }
+
+    .child-box,
+    .deleted-record-box {
+        align-items: flex-start;
+        gap: 0.6rem;
+    }
+
+    .subjects,
+    .multiple-subjects,
+    .class-subjects-removal-container,
+    .record-subjects-removal-container {
+        grid-template-columns: repeat(2, 50%);
+    }
+}

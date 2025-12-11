@@ -1,0 +1,41 @@
+.test-information,
+.update-test-container,
+.examination-information,
+.exam-update-box,
+.test-detail-box {
+    display: flex;
+    flex-direction: column;
+    row-gap: 0.5rem;
+}
+
+.update-test-container,
+.exam-update-box {
+    padding: 0.5rem;
+    border-radius: 0.3rem;
+    background: #EEE5EE;
+}
+
+.test-detail-box,
+.exam-detail-box {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    padding: 0.5rem;
+    background: #E9B2E9;
+    border-radius: 0.4rem;
+}
+
+.remark {
+    padding: 0.4rem;
+    width: 4.5rem;
+    color: #FFFFFF;
+    display: inline-block;
+}
+
+.good {
+    background: #216900;
+}
+
+.poor {
+    background: #C40000;
+}

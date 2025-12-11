@@ -1,0 +1,29 @@
+<p class="interface-title">Messages</p>
+<div class="messages-tab">
+    <p class="message-tab selected-option">View</p>
+    <p class="message-tab">Send</p>
+</div>
+<div class="sub-section messages-option">
+    <p class="interface-subtitle">View Messages</p>
+    <div class="sub-section messages-area">
+        <% if (messages.length < 1) { %>
+            <p>No messages to show right now.</p>
+        <% } else {
+            messages.forEach(message => { %>
+                <div class="message <%= message.direction %>">
+                    <p class="message-date"><%= message.date %></p>
+                    <i class="fas fa-trash delete-icon delete-message-icon" id=<%= message.id %>></i>
+                    <p><%= message.text %></p>
+                </div>
+            <% })
+        } %>
+    </div>
+</div>
+<div class="sub-section messages-option">
+    <p class="interface-subtitle">Send a Message</p>
+    <div>
+        <p for="message-box">Message</p>
+        <textarea id="message-box" placeholder="Type your message in here. The message will go to the school administrator."></textarea>
+    </div>
+    <button id="send-message-button">Send Message</button>
+</div>

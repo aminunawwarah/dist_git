@@ -1,0 +1,53 @@
+.all-subjects-boxes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: space-between;
+}
+
+.subject-box {
+    width: 15rem;
+    width: 15rem;
+    height: 6rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #ACAFDA;
+    transition: 0.5s ease all;
+    cursor: pointer;
+}
+
+.subject-box:hover {
+    background: #5175DF;
+}
+
+.subject-box:hover .description-text {
+    color: #FFFFFF;
+    transition: 0.5s ease all;
+}
+
+.selected-subject-box {
+    background: #382494;
+    transition: 0.5s ease all;
+}
+
+.selected-subject-box .description-text {
+    color: #FFFFFF;
+}
+
+.view-class-subjects-area {
+    display: none;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+@media screen and (max-width: 700px) {
+    .all-subjects-boxes {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .subject-box {
+        width: 100%;
+    }
+}

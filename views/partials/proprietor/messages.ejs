@@ -1,0 +1,42 @@
+<div class="detail-box">
+    <i class="fas fa-times icon close-detail-box"></i>
+    <p class="box-title">Messages</p>
+    <div class="content">
+        <p class="description-text">You can send messages to your staff or parents.</p>
+        <div class="field-section">
+            <p class="form-title">Send a Message</p>
+            <div>
+                <label for="reciepient-name">Enter the reciepient name</label>
+                <input id="reciepient-name" type="text" placeholder="The reciepient name in here...">
+            </div>
+            <label for="select-reciepient">Select the reciepient</label>
+            <select id="select-reciepient" value="Staff">
+                <option>Staff</option>
+                <option>Parents</option>
+                <option>Principal</option>
+                <option>Head Teacher</option>
+                <option>Finance</option>
+            </select>
+            <div>
+                <label for="message-content">Enter your message</label><br>
+                <textarea id="message-content" type="text" placeholder="Your message goes in here..."></textarea>
+            </div>
+            <button class="send-message">Send Message</button>
+        </div>
+        <div class="field-section">
+            <p class="form-title">Received Messages</p>
+            <div class="messages">
+                <% if (messages.length < 1) { %>
+                    <p class="description-text">No messages to show.</p>
+                <% } else {
+                    messages.forEach(message => { %>
+                        <div class="message">
+                            <p class="message-date"><%= message.date %></p>
+                            <p class="message-content"><%= message.message %></p>
+                        </div>
+                    <% })
+                }%>
+            </div>
+        </div>
+    </div>
+</div>

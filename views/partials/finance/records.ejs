@@ -1,0 +1,69 @@
+<p class="interface-title">View Records</p>
+<div class="record-tabs">
+    <p class="record-tab selected-option">View</p>
+    <p class="record-tab">Details</p>
+    <p class="record-tab">Deleted</p>
+</div>
+<div class="sub-section record-option">
+    <p class="interface-subtitle">View Records</p>
+    <div>
+        <p>Academic session</p>
+        <select id="view-record-academic-session">
+            <option>2023-2024</option>
+            <option>2024-2025</option>
+            <option>2025-2026</option>
+        </select>
+    </div>
+    <div>
+        <p>Academic term</p>
+        <select id="view-record-academic-term">
+            <option>First term</option>
+            <option>Second term</option>
+            <option>Third term</option>
+        </select>
+    </div>
+    <button id="fetch-record-button">Fetch Record</button>
+    <div class="sub-section view-record-table-area">
+
+    </div>
+    <div class="view-record-boxes">
+
+    </div>
+</div>
+<div class="sub-section record-option view-record-information-area">
+    <p>No information</p>
+</div>
+<div class="sub-section record-option">
+    <% if (deletedRecords.length < 1) { %>
+        <p>No deleted record is available.</p>
+    <% } else { %>
+        <table class="deleted-records-table">
+            <thead>
+                <th>Record ID</th>
+                <th class="center">Amount</th>
+                <th class="center">Date Deleted</th>
+                <th class="center">Restore</th>
+            </thead>
+            <tbody>
+                <% deletedRecords.forEach(rec => { %>
+                    <tr>
+                        <td><%= rec.id %></td>
+                        <td class="center"><%= rec.amount %></td>
+                        <td class="center"><%= rec.dateDeleted %></td>
+                        <td class="center"><i id="<%= rec.id %>" class="fas fa-reply table-icon restore-record-icon"></i></td>
+                    </tr>
+                <% }) %>
+            </tbody>
+        </table>
+        <div class="deleted-records-boxes">
+            <% deletedRecords.forEach(rec => { %>
+                <div class="deleted-record-box">
+                    <p>Record ID: <%= rec.id %></p>
+                    <p>Amount: <%= rec.amount %></p>
+                    <p>Deleted on: <%= rec.dateDeleted %></p>
+                    <p><i id="<%= rec.id %>" class="fas fa-reply table-icon restore-record-icon"></i></p>
+                </div>
+            <% }) %>
+        </div>
+    <% } %>
+</div>

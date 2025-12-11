@@ -1,0 +1,16 @@
+<p class="interface-title">Events</p>
+<div class="sub-section">
+    <p class="interface-subtitle">Events</p>
+    <% if (events.length < 1) { %>
+        <p>No events to show right now.</p>
+    <% } else {
+        events.forEach(event => { %>
+            <div class="event">
+                <div>
+                    <p><%= event.event %></p>
+                    <p>On: <%= event.eventDate %></p>
+                </div>
+            </div>
+        <% })
+    } %>  
+</div>

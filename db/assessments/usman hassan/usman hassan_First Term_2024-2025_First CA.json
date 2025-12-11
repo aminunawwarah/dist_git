@@ -1,0 +1,47 @@
+{
+	"studentName": "usman hassan",
+	"academicSession": "2024-2025",
+	"academicTerm": "First Term",
+	"assessmentType": "First CA",
+	"projectTitle": "Earth and Climate Change",
+	"projectScore": 9,
+	"total": 116,
+	"assessments": [
+		{
+			"subject": "Arabic",
+			"score": 12
+		},
+		{
+			"subject": "Creative Art",
+			"score": 14
+		},
+		{
+			"subject": "English Language",
+			"score": 12
+		},
+		{
+			"subject": "Hadith",
+			"score": 11
+		},
+		{
+			"subject": "Handwriting",
+			"score": 17
+		},
+		{
+			"subject": "Mathematics",
+			"score": 18
+		},
+		{
+			"subject": "Phonics",
+			"score": 9
+		},
+		{
+			"subject": "Quantitative Reasoning",
+			"score": 7
+		},
+		{
+			"subject": "Verbal Aptitude",
+			"score": 16
+		}
+	]
+}

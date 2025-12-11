@@ -1,0 +1,37 @@
+<div class="form-section subject-option">
+    <p class="form-title">Update Subjects</p>
+    <div class="all-subjects-boxes">
+        <% allSubjects.forEach(subject => { %>
+            <div class="subject-box">
+                <p class="box-subject-title description-text"><%= subject %></p>
+            </div>
+        <% }) %>
+    </div>
+    <div>
+        <p class="description-test">Class</p>
+        <select id="add-subject-class">
+            <option>Pre-nursery</option>
+            <option>Nursery 1</option>
+            <option>Nursery 2</option>
+            <option>Basic 1</option>
+            <option>Basic 2</option>
+            <option>Basic 3</option>
+            <option>Basic 4</option>
+            <option>Basic 5</option>
+            <option>JSS 1</option>
+            <option>JSS 2</option>
+            <option>JSS 3</option>
+            <option>SSS 1</option>
+            <option>SSS 2</option>
+            <option>SSS 3</option>
+        </select>
+    </div>
+    <div>
+        <p class="description-text">Operation type</p>
+        <select id="subject-operation-type">
+            <option>Add as new subjects</option>
+            <option>Replace existing subjects</option>
+        </select>
+    </div>
+    <button id="update-class-subjects-button">Update</button>
+</div>

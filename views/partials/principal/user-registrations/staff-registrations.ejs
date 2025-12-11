@@ -1,0 +1,103 @@
+<div class="field-section users-management-option">
+    <p class="form-title">Register a Staff</p>
+    <div>
+        <label for="staff-name">Enter the staff name</label><br>
+        <input id="staff-name" type="text" placeholder="The staff in here...">
+    </div>
+    <div>
+        <label for="staff-email">Enter the staff email</label><br>
+        <input id="staff-email" type="text" placeholder="The staff email in here...">
+    </div>
+    <div>
+        <label for="staff-password">Create a password for the staff</label><br>
+        <input id="staff-password" type="password" placeholder="The staff password in here...">
+    </div>
+    <div>
+        <label for="confirm-staff-password">Confirm the password</label><br>
+        <input id="confirm-staff-password" type="password" placeholder="Confirm the staff password...">
+    </div>
+    <div>
+        <label for="staff-phone-number">Enter the staff phone number</label><br>
+        <input id="staff-phone-number" type="number" placeholder="The staff phone number in here...">
+    </div>
+    <div>
+        <label for="staff-address">Enter the staff address</label><br>
+        <input id="staff-address" type="text" placeholder="The staff address in here...">
+    </div>
+    <div>
+        <label for="staff-class">Enter the staff class</label>
+        <select id="staff-class"  value="Pre-nursery">
+            <option>Pre-nursery</option>
+            <option>Nursery 1</option>
+            <option>Nursery 2</option>
+            <option>Basic 1</option>
+            <option>Basic 2</option>
+            <option>Basic 3</option>
+            <option>Basic 4</option>
+            <option>Basic 5</option>
+            <option>JSS 1</option>
+            <option>JSS 2</option>
+            <option>JSS 3</option>
+            <option>SSS 1</option>
+            <option>SSS 2</option>
+            <option>SSS 3</option>
+        </select>
+    </div>
+    <button class="register-staff">Register Staff</button>
+    <p class="form-title">Update Staff Information</p>
+    <% if (staff.length < 1) { %>
+        <p class="description-text">No staff is registered.</p>
+    <% } else { %>
+        <div>
+            <label for="update-staff-names-list">Select the teacher name</label><br>
+            <select id="update-staff-names-list">
+                <% staff.forEach(teacher => { %>
+                    <option><%= teacher %></option>
+                <% }) %>
+            </select>
+        </div>
+        <button id="obtain-staff-information-button">Obtain Information</button>
+        <div class="update-staff-information-area">
+            <div>
+                <label for="update-staff-class-new-class">Select the teacher new class</label>
+                <select id="update-staff-class-new-class"  value="">
+                    <option>Pre-nursery</option>
+                    <option>Nursery 1</option>
+                    <option>Nursery 2</option>
+                    <option>Basic 1</option>
+                    <option>Basic 2</option>
+                    <option>Basic 3</option>
+                    <option>Basic 4</option>
+                    <option>Basic 5</option>
+                    <option>JSS 1</option>
+                    <option>JSS 2</option>
+                    <option>JSS 3</option>
+                    <option>SSS 1</option>
+                    <option>SSS 2</option>
+                    <option>SSS 3</option>
+                </select>
+            </div>
+            <div>
+                <label for="current-staff-username">Current staff username</label><br>
+                <input id="current-staff-username" type="text" placeholder="" value="">
+            </div>
+            <div>
+                <label for="current-staff-password">Current staff password</label><br>
+                <input type="text" id="current-staff-password" value="" placeholder="">
+            </div>
+            <div>
+                <label for="current-staff-email">Current staff email</label><br>
+                <input type="email" id="current-staff-email" value="" placeholder="">
+            </div>
+            <div>
+                <label for="current-staff-address">Current staff address</label><br>
+                <input type="text" id="current-staff-address" value="" placeholder="">
+            </div>
+            <div>
+                <label for="current-staff-phone">Current staff phone</label><br>
+                <input type="number" id="current-staff-phone" value="" placeholder="">
+            </div>
+            <button id="update-staff-information-button">Update Information</button>
+        </div>
+    <% } %>
+</div>

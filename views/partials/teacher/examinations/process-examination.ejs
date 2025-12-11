@@ -1,0 +1,69 @@
+<div class="form-section examination-option">
+    <p class="form-title">Process Examination</p>
+    <% if (classStudents.length < 1 || classSubjects.length < 1) { %>
+        <p class="description-text">You cannot process a new examination result because either no student is registered in the class 
+        or there are no subjects available for the class.</p>
+    <% } else { %>
+        <div>
+            <label>Student class</label>
+            <input type="text" id="process-examination-class-list" value="<%= staffClass %>" readonly>
+        </div>
+        <div class="process-examination-area" style="display: flex;">
+            <p class="form-title">Basic Information</p>
+            <div>
+                <p class="description-text">Student name</p>
+                <select id="process-examination-student-name">
+                    <% classStudents.forEach(student => { %>
+                        <option><%= student %></option>
+                    <% }) %>
+                </select>
+            </div>
+            <div>
+                <p class="description-text">Academic session</p>
+                <select id="process-result-academic-session">
+                    <option>2024-2025</option>
+                    <option>2025-2026</option>
+                    <option>2026-2027</option>
+                    <option>2027-2028</option>
+                </select>
+            </div>
+            <div>
+                <p class="description-text">Academic term</p>
+                <select id="process-result-academic-term">
+                    <option>First Term</option>
+                    <option>Second Term</option>
+                    <option>Third Term</option>
+                </select>
+            </div>
+            <div>
+                <p class="description-text">Vacation date</p>
+                <div id="process-vacation-date"></div>
+            </div>
+            <div>
+                <p class="description-text">Resumption date</p>
+                <div id="process-resumption-date"></div>
+            </div>
+            <p class="form-title">Subjects and Scores</p>
+            <div class="process-result-subjects">
+                <% classSubjects.forEach(sub => { %>
+                    <div>
+                        <label>Score for <b class="description-text process-exam-subject"><%= sub %></b>:</label><br>
+                        <input class="process-exam-score" type="number" placeholder="Score for <%= sub %> examination...">
+                    </div>
+                <% }) %>
+            </div>
+            <p class="form-title">Comments</p>
+            <div>
+                <p class="description-text">Examination comment</p>
+                <select id="process-comments">
+                    <option>An excellent performance. Keep it up. Put more efforts next term.</option>
+                    <option>A good result. Work harder for a better performance.</option>
+                    <option>An impresessive result. Aim for further improvement next term.</option>
+                    <option>Your exam result is below expectation. Strengthen your areas for improvement.</option>
+                    <option>Your examination performance needs improvement. Work harder next term.</option>
+                </select>
+            </div>
+            <button id="upload-examination-button">Upload Examination</button>
+        </div>
+    <% } %>
+</div>

@@ -1,0 +1,41 @@
+<div class="detail-box">
+    <i class="fas fa-times icon close-detail-box"></i>
+    <p class="box-title">Financial Records</p>
+    <div class="content">
+        <div class="field-section">
+            <p class="form-title">Fetch Financial Record</p>
+            <div>
+                <label for="fetch-academic-session">Select the academic session</label><br>
+                <select id="fetch-academic-session" value="2024">
+                    <option>2024-2025</option>
+                </select>
+            </div>
+            <div>
+                <label for="fetch-term-session">Select the academic term</label><br>
+                <select id="fetch-term-session" value="First Term">
+                    <option>First Term</option>
+                </select>
+            </div>
+            <button class="fetch-transaction-button">Fetch Transaction</button>
+        </div>
+        <div class="transaction-details">
+            <p class="form-title"></p>
+            <table width="100%" border="1">
+                <thead>
+                    <tr>
+                        <th>Amount</th>
+                        <th>Session</th>
+                        <th>Term</th>
+                        <th>Mode</th>
+                        <th>Date</th>
+                        <th>Purpose</th>
+                    </tr>
+                </thead>
+                <tbody class="transaction-table">
+
+                </tbody>
+            </table>
+            <button class="download-records">Download</button>
+        </div>
+    </div>
+</div>

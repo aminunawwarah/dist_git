@@ -1,0 +1,92 @@
+table {
+    width: 100%;
+}
+
+tr:nth-of-type(odd) {
+    background: #919191;
+}
+
+tr:nth-of-type(even) {
+    background: #bbbdc9;
+}
+
+thead, 
+th {
+    background: var(--tertiary-color);
+    color: #FFFFFF;
+    padding: 0.4rem;
+}
+
+.process-examination-area,
+.process-result-subjects,
+.update-result-area,
+.update-examination-subjects-area,
+.view-result-area,
+.view-scores-boxes,
+.process-test-area,
+.process-test-subjects,
+.view-test-area,
+.view-test-boxes,
+.update-test-area,
+.update-test-scores {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.process-examination-area,
+.update-result-area,
+.view-result-area,
+.view-scores-boxes,
+.process-test-area,
+.view-test-area,
+.view-test-boxes,
+.update-test-area {
+    display: none;
+}
+
+.center {
+    text-align: center;
+}
+
+.result-box,
+.view-test-box {
+    background: #C0C0C0;
+    border-radius: 0.4rem;
+    padding: 0.6rem;
+}
+
+.result-box-title,
+.test-box-title {
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 0.5rem;
+}
+
+.poor,
+.good {
+    width: 5rem;
+    padding: 0.2rem;
+    color: #FFFFFF;
+    display: inline-block;
+}
+
+.poor {
+    background: #C40000;
+}
+
+.good {
+    background: #006611;
+}
+
+@media screen and (max-width: 700px) {
+    .view-scores-boxes,
+    .view-test-boxes {
+        display: flex;
+    }
+
+    .view-scores-table,
+    .view-test-table {
+        display: none;
+    }
+}

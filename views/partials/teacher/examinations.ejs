@@ -1,0 +1,16 @@
+<div class="detail-box">
+    <i class="fas fa-times icon close-detail-box"></i>
+    <p class="box-title">Examinations</p>
+    <div class="content">
+        <div class="tab-options examinations-tabs">
+            <div class="tab-option examination-tab selected-option">Process</div>
+            <div class="tab-option examination-tab">Update</div>
+            <div class="tab-option examination-tab">View</div>
+            <div class="tab-option examination-tab">Delete</div>
+        </div>
+        <%- include('examinations/process-examination.ejs') %>
+        <%- include('examinations/update-examination.ejs') %>
+        <%- include('examinations/view-examination.ejs') %>
+        <%- include('examinations/delete-examination.ejs') %>
+    </div>
+</div>

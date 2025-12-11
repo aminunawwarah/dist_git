@@ -1,0 +1,47 @@
+<div class="detail-box">
+    <i class="fas fa-times icon close-detail-box"></i>
+    <p class="box-title">Payment Receipts</p>
+    <div class="content">
+        <div class="field-section">
+            <p class="form-title">Fetch Receipts</p>
+            <div>
+                <label for="fetch-academic-session">Select the academic session</label><br>
+                <select id="fetch-academic-session">
+                    <option>2024-2025</option>
+                    <option>2025-2026</option>
+                    <option>2026-2027</option>
+                    <option>2027-2028</option>
+                </select>
+            </div>
+            <div>
+                <label for="fetch-academic-term">Select the academic term</label><br>
+                <select id="fetch-academic-term">
+                    <option>First Term</option>
+                    <option>Second Term</option>
+                    <option>Third Term</option>
+                </select>
+            </div>
+            <button class="fetch-receipts-button">Fetch Receipts</button>
+            <div class="children children-receipts">    
+                <p class="form-title">School Fees Receipts</p>
+                <div class="receipts">
+
+                </div>
+            </div>
+        </div>
+        <div class="field-section">
+            <p class="form-title">Submit Payment Receipt</p>
+            <p class="description-text">You can submit the receipt of online or bank transfer payments to the school
+                financial officer for record purpose.
+            </p>
+            <p class="description-text">Note that only .png, .jpg, and .jpeg file extensions are allowed. Also, the file
+                size should not exceed 300 kb.
+            </p>
+            <form id="receipt-submission-form" action="submit_receipt" method="POST" enctype="multipart/form-data">
+                <label for="receipt-submission-field">Choose the file you want to send</label>
+                <input id="receipt-submission-field" type="file" accept=".png, .jpg, .jpeg">
+                <button>Submit</button>
+            </form>
+        </div>
+    </div>
+</div>

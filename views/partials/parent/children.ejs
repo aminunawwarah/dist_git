@@ -1,0 +1,19 @@
+<div class="detail-box">
+    <i class="fas fa-times icon close-detail-box"></i>
+    <p class="box-title">Children</p>
+    <div class="content">
+        <% if (children.length < 1) { %>
+            <p class="description-text">You don't have any child to show.</p>
+        <% } else { %>
+            <div class="children">
+                <% children.forEach(child => { %>
+                    <div class="child">
+                        <p class="child-info description-text">Student name: <span class="student-name detail"><%= child.studentName %></span> </p>
+                        <p class="child-info description-text">Student class: <span class="detail"><%= child.studentClass %></span></p>
+                        <p class="child-info description-text">Date of admission: <span class="detail"><%= child.admissionDate %></span></p>
+                    </div>
+                <% }) %>
+            </div>
+        <% } %>
+    </div>
+</div>

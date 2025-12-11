@@ -1,0 +1,22 @@
+[
+	{
+		"amount": 2500,
+		"session": "2024-2025",
+		"term": "First Term",
+		"mode": "Bank Transfer",
+		"date": "2025-12-04",
+		"purpose": "School Fees Payment",
+		"parentName": "hassan sani",
+		"studentName": "habiba auwal"
+	},
+	{
+		"amount": 2500,
+		"session": "2024-2025",
+		"term": "First Term",
+		"mode": "Bank Transfer",
+		"date": "2025-12-04",
+		"purpose": "School Fees Payment",
+		"parentName": "hassan sani",
+		"studentName": "habiba auwal"
+	}
+]

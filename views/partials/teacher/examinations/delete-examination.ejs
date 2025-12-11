@@ -1,0 +1,33 @@
+<div class="form-section examination-option">
+    <p class="form-title">Delete Examination</p>
+    <% if (classStudents.length < 1) { %>
+        <p class="description-text">No result is available.</p>
+    <% } else { %>
+        <div>
+            <p class="description-text">Available names</p>
+            <select id="delete-result-student-names">
+                <% classStudents.forEach(studentName => { %>
+                    <option><%= studentName %></option>
+                <% }) %>
+            </select>
+        </div>
+        <div>
+            <p class="description-text">Academic session</p>
+            <select id="delete-result-academic-session">
+                <option>2024-2025</option>
+                <option>2025-2026</option>
+                <option>2026-2027</option>
+                <option>2027-2028</option>
+            </select>
+        </div>
+        <div>
+            <p class="description-text">Academic term</p>
+            <select id="delete-result-academic-term">
+                <option>First Term</option>
+                <option>Second Term</option>
+                <option>Third Term</option>
+            </select>
+        </div>
+        <button id="delete-result-button">Delete Result</button>
+    <% } %>
+</div>

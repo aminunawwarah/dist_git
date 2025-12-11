@@ -1,0 +1,16 @@
+<p class="interface-title">Announcements</p>
+<div class="sub-section">
+    <p class="interface-subtitle">View Announcements</p>
+    <div class="sub-section announcements">
+        <% if (announcements.length < 1) { %>
+            <p>No announcements to show right now.</p>
+        <% } else {
+            announcements.forEach(ann => { %>
+                <div class="announcement">
+                    <p class="announcement-date"><%= ann.announcementDate %></p>
+                    <p><%= ann.text %></p>
+                </div>
+            <% })
+        } %>
+    </div>
+</div>

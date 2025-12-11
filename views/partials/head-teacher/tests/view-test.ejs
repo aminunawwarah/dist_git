@@ -1,0 +1,73 @@
+<div class="form-section test-option">
+    <p class="form-title">View Student Assessment</p>
+    <% if (testStudentNames.length < 1) { %>
+        <p class="description-text">No test is available.</p>
+    <% } else { %>
+        <div>
+            <label for="view-assessment-student-name">Available names</label>
+            <select id="view-assessment-student-name">
+                <% testStudentNames.forEach(studentName => { %>
+                    <option><%= studentName %></option>
+                <% }) %>
+            </select>
+        </div>
+        <div>
+            <label for="view-test-assessment-term">Select the academic term</label>
+            <select id="view-test-assessment-term">
+                <option>First Term</option>
+                <option>Second Term</option>
+                <option>Third Term</option>
+            </select>
+        </div>
+        <div>
+            <label for="view-test-assessment-session">Select the academic session</label>
+            <select id="view-test-assessment-session">
+                <option>2024-2025</option>
+                <option>2025-2026</option>
+                <option>2026-2027</option>
+                <option>2027-2028</option>
+                <option>2028-2029</option>
+            </select>
+        </div>
+        <div>
+            <label for="view-test-assessment-type">Select the assessment</label>
+            <select id="view-test-assessment-type">
+                <option>First CA</option>
+                <option>Second CA</option>
+            </select>
+        </div>
+        <button id="obtain-assessment-information-button">Obtain Information</button>
+        <div class="view-test-area">
+            <p class="form-title">Basic Information</p>
+            <div>
+                <p class="description-text">Student name: <b style="text-transform: capitalize;" class="description-text view-test-student-name-text"></b></p>
+                <p class="description-text">Test type: <b class="description-text view-test-type-text"></b></p>
+                <p class="description-text">Academic session: <b class="description-text view-test-academic-session"></b></p>
+                <p class="description-text">Academic term: <b class="description-text view-test-academic-term"></b></p>
+            </div>
+            <p class="form-title">Subjects and Scores</p>
+            <table class="view-test-table">
+                <thead>
+                    <th>Subject</th>
+                    <th>Score</th>
+                    <th>Comment</th>
+                </thead>
+                <tbody class="view-test-table-body">
+    
+                </tbody>
+            </table>
+            <div class="view-test-boxes">
+
+            </div>
+            <div>
+                <p class="description-text">Total score: <b class="description-text view-test-total-score-text"></b></p>
+            </div>
+            <p class="form-title">Project</p>
+            <div>
+                <p class="description-text">Project title: <b class="description-text view-test-project-title-text"></b></p>
+                <p class="description-text">Project score: <b class="description-text view-test-project-score-text"></b></p>
+            </div>
+            <button id="download-test">Download</button>
+        </div>
+    <% } %>
+</div>

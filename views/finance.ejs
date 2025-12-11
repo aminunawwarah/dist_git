@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/font-families.css">
+    <link rel="stylesheet" href="Notification-Dialog/styles/font-families.css">
+    <link rel="stylesheet" href="Notification-Dialog/styles/notification-dialog-styles.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/css/all.css">
+    <link rel="stylesheet" href="css/forms.css">
+    <link rel="stylesheet" href="please-wait/please-wait.css">
+    <script defer src="please-wait/please-wait.js"></script>
+    <script defer src="Notification-Dialog/functions/notification-dialog-functions.js"></script>
+    <script defer src="js/jspdf.min.js"></script>
+    <script defer src="js/jspdf.plugin.autotable.min.js"></script>
+    <script defer src="js/fonts/Nunito-Bold-normal.js"></script>
+    <script defer src="js/fonts/Nunito-Regular-normal.js"></script>
+    <script defer src="js/fonts/Poppins-Regular-normal.js"></script>
+    <script defer src="js/image URIs/school-address-uri.js"></script>
+    <script defer src="js/image URIs/transparent-logo-uri.js"></script>
+    <script defer src="bundles/finance/finance.js"></script>
+    <title>Salsabeel Islamic School</title>
+</head>
+<body>
+    <div class="please-wait-overlay">
+        <p class="please-wait-text">Please wait...</p>
+    </div>
+    <header>
+        <p class="head-text">Dashboard</p>
+        <i class="fas fa-bars menu-icon"></i>
+    </header>
+    <div class="dashboard-content">
+        <div class="left-side-content">
+            <i class="fas fa-times icon close-side-options"></i>
+            <div class="side-head">
+                <center>
+                    <i class="fas fa-user user-icon"></i>
+                    <p class="user-text">Finance</p>
+                </center>
+            </div>
+            <div class="left-options">
+                <div class="left-option">
+                    <i class="fas fa-record-vinyl option-icon"></i>
+                    <p class="option-text">Financial Records</p>
+                </div>
+                <div class="left-option">
+                    <i class="fas fa-calendar option-icon"></i>
+                    <p class="option-text">Calendar</p>
+                </div>
+                <div class="left-option">
+                    <i class="fas fa-edit option-icon"></i>
+                    <p class="option-text">Enter a Record</p>
+                </div>
+                <div class="left-option">
+                  <i class="fas fa-receipt option-icon"></i>
+                  <p class="option-text">Receipts</p>
+                </div>
+                <div class="left-option">
+                    <i class="fas fa-trash option-icon"></i>
+                    <p class="option-text">Record Removal</p>
+                </div>
+                <div class="left-option">
+                    <i class="fas fa-upload option-icon"></i>
+                    <p class="option-text">Submissions</p>
+                </div>
+                <div class="left-option">
+                    <i class="fas fa-envelope option-icon"></i>
+                    <p class="option-text">Messages</p>
+                </div>
+            </div>
+        </div>
+        <div class="right-side-content">
+            <div class="side-heading">
+                <p class="heading-text">Welcome to your dashboard! Let's get started.</p>
+                <p class="description-text">Explore the various options available to you to make the most of your experience. Feel free to
+                navigate through the different sections to find the tools and information you need. Take the advantage
+                of all the features at your disposal to streamline your workflow.</p>
+                <p class="description-text">Don't hesitate to experiment and discover the best way to use the dashboard
+                to suit your needs. Click the bars icon on the top and choose any of the available options.</p>
+            </div>
+            <div class="detail-box">
+                <i class="fas fa-times icon close-detail-box"></i>
+                <p class="box-title">Financial Records</p>
+                <div class="content">
+                    <div class="field-section">
+                        <p class="form-title">Fetch Financial Record</p>
+                        <div>
+                            <label for="fetch-academic-session">Select the academic session</label><br>
+                            <select id="fetch-academic-session">
+                                <option>2024-2025</option>
+                                <option>2025-2026</option>
+                                <option>2026-2027</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="fetch-term-session">Select the academic term</label><br>
+                            <select id="fetch-term-session">
+                                <option>First Term</option>
+                                <option>Second Term</option>
+                                <option>Third Term</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="fetch-type">Select the record type</label><br>
+                            <select id="fetch-type">
+                                <option>All</option>
+                                <option>Expenses</option>
+                                <option>School Fees Payment</option>
+                            </select>
+                        </div>
+                        <button class="fetch-transaction-button">Fetch Transaction</button>
+                    </div>
+                    <div class="transaction-details">
+                        <p class="form-title"></p>
+                        <table width="100%" border="1">
+                            <thead>
+                                <tr>
+                                    <th>Date</th>
+                                    <th>Amount</th>
+                                    <th>Mode</th>
+                                    <th>Purpose</th>
+                                </tr>
+                            </thead>
+                            <tbody class="transaction-table">
+
+                            </tbody>
+                        </table>
+                        <button class="download-records">Download</button>
+                    </div>
+                    <div class="school-fees-details">
+                        <p class="form-title"></p>
+                        <table width="100%" border="1">
+                            <thead>
+                                <tr>
+                                    <th>Date</th>
+                                    <th>Amount</th>
+                                    <th>Mode</th>
+                                    <th>Parent Name</th>
+                                </tr>
+                            </thead>
+                            <tbody class="school-fees-table">
+
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="field-section">
+                        <p class="form-title">Fetch School Fees Information</p>
+                        <div>
+                            <label for="school-fees-fetch-term">Select the term</label><br>
+                            <select id="school-fees-fetch-term">
+                                <option>First Term</option>
+                                <option>Second Term</option>
+                                <option>Third Term</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="school-fees-fetch-session">Select the session</label><br>
+                            <select id="school-fees-fetch-session">
+                                <option>2024-2025</option>
+                                <option>2025-2026</option>
+                                <option>2026-2027</option>
+                            </select>
+                        </div>
+                        <button class="fetch-school-fees-button">Fetch Record</button>
+                        <div class="school-fees-information">
+                            <table width="100%" border="1">
+                                <thead>
+                                    <tr>
+                                        <th>Student</th>
+                                        <th>Parent</th>
+                                        <th>Total</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="school-fees-information-table">
+
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="detail-box">
+                <i class="fas fa-times icon close-detail-box"></i>
+                <p class="box-title">Calendar</p>
+                <div class="content">
+                    <p class="description-text">Stay informed and organized with our school calendar. Find important dates,
+                    holidays, and exam schedules at a glance. Never miss a deadline or special occasion. You can view the school calendar for the term in here.</p>
+                    <p class="description-text">Click the button below to view the term calendar.</p>
+                    <a href="submissions/calendar/staff_calendar.pdf" >
+                        <button style="width: 100%;" class="view-calendar-button">View Calendar</button>
+                    </a>
+                </div>
+            </div>
+            <div class="detail-box">
+                <i class="fas fa-times icon close-detail-box"></i>
+                <p class="box-title">Enter a Record</p>
+                <div class="content">
+                    <div class="field-section">
+                       <p class="form-title">School Fees Payment</p>
+                        <div>
+                            <label for="student-payment-name">Enter the student name</label><br>
+                            <input type="text" list="students" id="student-payment-name" placeholder="Start typing the student name...">
+                            <datalist id="students">
+                                <% students.forEach(student => { %>
+                                    <option><%= student.studentName.toUpperCase() %></option>
+                                <% }) %>
+                            </datalist>
+                        </div>
+                        <div>
+                            <label for="student-parent-name">Select the parent name</label><br>
+                            <select id="student-parent-name">
+                              <% parents.forEach(parent => { %>
+                                <option><%= parent.toUpperCase() %></option>
+                              <% }) %>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="payment-amount">Enter the payment amount</label><br>
+                            <input id="payment-amount" type="number" placeholder="The payment amount in here...">
+                        </div>
+                        <div>
+                            <label for="payment-mode">Select the payment mode</label>
+                            <select id="payment-mode" value="Bank Transfer">
+                                <option>Bank Transfer</option>
+                                <option>Cash</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="payment-academic-session">Select the academic session</label>
+                            <select id="payment-academic-session" value="2024-2025">
+                                <option>2024-2025</option>
+                                <option>2025-2026</option>
+                                <option>2026-2027</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="payment-academic-term">Select the academic term</label>
+                            <select id="payment-academic-term" value="First Term">
+                                <option>First Term</option>
+                                <option>Second Term</option>
+                                <option>Third Term</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="payment-status">Select the payment status</label>
+                            <select id="payment-status" value="Partial Payment">
+                                <option>Partial Payment</option>
+                                <option>Complete Payment</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="school-fees-payment-date-field">Enter the payment date</label><br>
+                            <input id="school-fees-payment-date-field" type="date">
+                        </div>
+                        <button class="make-school-fees-payment">Make Payment</button>
+                    </div>
+                    <div class="field-section">
+                        <p class="form-title">Enter a Record</p>
+                        <div>
+                            <label for="transaction-academic-session">Select the academic session</label>
+                            <select id="transaction-academic-session" value="2024-2025">
+                                <option>2024-2025</option>
+                                <option>2025-2026</option>
+                                <option>2026-2027</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="transaction-academic-term">Select the academic term</label>
+                            <select id="transaction-academic-term" value="First Term">
+                                <option>First Term</option>
+                                <option>Second Term</option>
+                                <option>Third Term</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="transaction-mode">Select the payment mode</label>
+                            <select id="transaction-mode" value="Bank Transfer">
+                                <option>Bank Transfer</option>
+                                <option>Cash</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="transaction-purpose">Enter the transaction purpose</label><br>
+                            <input id="transaction-purpose" type="text" placeholder="The record purpose in here...">
+                        </div>
+                        <div>
+                            <label for="transaction-amount">Enter the transaction amount</label><br>
+                            <input id="transaction-amount" type="number" placeholder="The transaction amount in here...">
+                        </div>
+                        <div>
+                            <label for="transaction-date">Enter the transaction date</label><br>
+                            <input id="transaction-date" type="date" placeholder="The transaction date in here...">
+                        </div>
+                        <button class="submit-transaction">Submit Transaction</button>
+                    </div>
+                </div>
+            </div>
+            <div class="detail-box">
+              <i class="fas fa-times icon close-detail-box"></i>
+              <p class="box-title">Submitted Receipts</p>
+              <div class="content">
+                <div class="receipts">
+                  <% if (receipts.length < 1) { %>
+                    <p class="description-text">There are no submitted receipts.</p>
+                  <% } else {
+                    receipts.forEach(receipt => { %>
+                      <a target="_blank" class="receipt-file-link" <%= `href=submissions/receipts/${receipt}` %>>
+                          <p class="fas fa-receipt file-icon"></p>
+                          <p><%= receipt %></p>
+                      </a>
+                    <% })
+                  } %>
+                </div>
+              </div>
+            </div>
+            <div class="detail-box">
+                <i class="fas fa-times icon close-detail-box"></i>
+                <p class="box-title">Record Removal</p>
+                <div class="content">
+                    <div class="field-section">
+                        <p class="form-title">Remove a Record</p>
+                        <p class="description-text">You can remove a record that you entered incorrectly. You need to fetch the records first,
+                            then you select the one you want to remove.
+                        </p>
+                        <div>
+                            <label for="fetch-removal-term">Select the term</label><br>
+                            <select id="fetch-removal-term" value="First Term">
+                                <option>First Term</option>
+                                <option>Second Term</option>
+                                <option>Third Term</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="fetch-removal-session">Select the session</label><br>
+                            <select id="fetch-removal-session" value="2024-2025">
+                                <option>2024-2025</option>
+                                <option>2025-2026</option>
+                                <option>2026-2027</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="record-removal-type">Select the record type</label><br>
+                            <select id="record-removal-type" value="Expenses">
+                                <option>Expenses</option>
+                                <option>School Fees Payment</option>
+                            </select>
+                        </div>
+                        <button class="removal-fetch-button">Fetch Record</button>
+                    </div>
+                    <div class="records">
+                        <p class="form-title record-removal-section-title"></p>
+                        <div class="record-data">
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="detail-box">
+                <i class="fas fa-times icon close-detail-box"></i>
+                <p class="box-title">Submissions</p>
+                <div class="content">
+                    <p class="description-text">Welcome to the Submissions Section. In here, you can submit the exam questions for your subject(s).
+                    </p>
+                    <div class="field-section">
+                        <p class="form-title">Submit Questions</p>
+                        <div>
+                            <form id="questions-form" action="upload_questions" method="POST" enctype="multipart/form-data">
+                                <label for="questions-field">Choose the file to upload</label>
+                                <input id="questions-field" type="file" accept=".pdf, .doc, .docx">
+                                <button>Submit File</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="detail-box">
+                <i class="fas fa-times icon close-detail-box"></i>
+                <p class="box-title">Messages</p>
+                <div class="content">
+                    <div class="messages">
+                        <% if (messages.length < 1) { %>
+                            <p class="description-text">No messages to show.</p>
+                        <% } else {
+                            messages.forEach(message => { %>
+                                <div class="message">
+                                    <p class="message-date"><%= message.date %></p>
+                                    <p class="message-content"><%= message.message %></p>
+                                </div>
+                            <% })
+                        }%>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

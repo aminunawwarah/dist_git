@@ -1,0 +1,82 @@
+<div class="detail-box">
+    <i class="fas fa-times icon close-detail-box"></i>
+    <p class="box-title">Manage Students</p>
+    <% if (classStudents.length < 1 || classSubjects.length < 1) { %>
+        <p class="description-text">There are no students registered in the class.</p>
+    <% } else { %>
+        <div class="content">
+            <p class="description-text">In here, you can view or update the class of a student.</p>
+            <div class="field-section">
+                <p class="form-title">View Student Information</p>
+                <div>
+                    <label for="info-student-name">Select the student name</label><br>
+                    <select id="info-student-name">
+                        <% classStudents.forEach(student => { %>
+                            <option><%= student %></option>
+                        <% }) %>
+                    </select>
+                </div>
+                <button class="view-student-info-button">View Information</button>
+                <div class="student-information-box">
+                    <p class="field-section-title" style="margin-bottom: 1rem;">Student Information</p>
+                    <div>
+                        <p class="description-text student-name-text student-name"></p>
+                        <p class="description-text student-parent-text student-name"></p>
+                        <p class="description-text student-class-text"></p>
+                        <p class="description-text student-addmission-text"></p>
+                    </div>
+                </div>
+            </div>
+            <div class="field-section">
+                <p class="form-title">Update Student Class</p>
+                <div>
+                    <label for="update-student-name">Enter the student name</label>
+                    <select id="update-student-name">
+                        <% classStudents.forEach(student => { %>
+                            <option><%= student %></option>
+                        <% }) %>
+                    </select>
+                </div>
+                <div>
+                    <label for="previous-class">Select the student's previous class</label>
+                    <select id="previous-class" value="Pre-nursery">
+                        <option>Pre-nursery</option>
+                        <option>Nursery 1</option>
+                        <option>Nursery 2</option>
+                        <option>Basic 1</option>
+                        <option>Basic 2</option>
+                        <option>Basic 3</option>
+                        <option>Basic 4</option>
+                        <option>Basic 5</option>
+                        <option>JSS 1</option>
+                        <option>JSS 2</option>
+                        <option>JSS 3</option>
+                        <option>SSS 1</option>
+                        <option>SSS 2</option>
+                        <option>SSS 3</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="new-class">Select the student's new class</label>
+                    <select id="new-class" value="Pre-nursery">
+                        <option>Pre-nursery</option>
+                        <option>Nursery 1</option>
+                        <option>Nursery 2</option>
+                        <option>Basic 1</option>
+                        <option>Basic 2</option>
+                        <option>Basic 3</option>
+                        <option>Basic 4</option>
+                        <option>Basic 5</option>
+                        <option>JSS 1</option>
+                        <option>JSS 2</option>
+                        <option>JSS 3</option>
+                        <option>SSS 1</option>
+                        <option>SSS 2</option>
+                        <option>SSS 3</option>
+                    </select>
+                </div>
+                <button class="update-student-button">Update Information</button>
+            </div>
+        </div>
+    <% } %>
+</div>

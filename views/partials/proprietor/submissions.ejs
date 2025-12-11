@@ -1,0 +1,18 @@
+<div class="detail-box">
+    <i class="fas fa-times icon close-detail-box"></i>
+    <p class="box-title">Submitted Files</p>
+    <div class="content">
+        <div class="exam-files">
+            <% if (examFiles.length < 1) { %>
+                <p class="description-text">No questions were submitted.</p>
+            <% } else {
+                examFiles.forEach(exam => { %>
+                    <a class="exam-file-link" <%= `href=submissions/questions/${exam}` %>>
+                        <p class="fas fa-file file-icon"></p>
+                        <p><%= exam %></p>
+                    </a>
+                <% })
+             } %>
+        </div>
+    </div>
+</div>

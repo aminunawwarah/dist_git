@@ -1,0 +1,46 @@
+<div class="detail-box">
+    <i class="fas fa-times icon close-detail-box"></i>
+    <p class="box-title">Submissions</p>
+    <div class="content">
+        <p class="description-text">Welcome to the Submission Section. In here, you can submit documents, or see what others have
+        submitted. Make sure you follow the provided guidelines carefully to ensure your documents have been submitted correctly.
+        </p>
+        <div class="field-section">
+            <p class="form-title">Submit Questions</p>
+            <div>
+                <form id="questions-form" action="upload_questions" method="POST" enctype="multipart/form-data">
+                    <label for="questions-field">Choose the file to upload</label>
+                    <input id="questions-field" type="file" accept=".pdf, .doc, .docx">
+                    <button>Submit File</button>
+                </form>
+            </div>
+        </div>
+        <div class="field-section">
+            <p class="form-title">Submit Project/Assignment</p>
+            <div>
+                <form id="project-form" action="upload_project" method="POST" enctype="multipart/form-data">
+                    <label for="project-field">Choose the project/assignment file to upload</label>
+                    <input type="file" id="project-field" accept=".pdf, .doc, .docx">
+                    <button>Upload File</button>
+                </form>
+            </div>
+        </div>
+        <div class="field-section">
+            <p class="form-title">Submitted Exam Files</p>
+            <div>
+                <div class="exam-files">
+                    <% if (examFiles.length < 1) { %>
+                        <p class="description-text">No questions were submitted.</p>
+                    <% } else {
+                        examFiles.forEach(exam => { %>
+                            <a class="exam-file-link" <%= `href=submissions/questions/${exam}` %>>
+                                <p class="fas fa-file file-icon"></p>
+                                <p><%= exam %></p>
+                            </a>
+                        <% })
+                     } %>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

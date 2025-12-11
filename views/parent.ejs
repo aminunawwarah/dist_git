@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/font-families.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/css/all.css">
+    <link rel="stylesheet" href="Notification-Dialog/styles/font-families.css">
+    <link rel="stylesheet" href="Notification-Dialog/styles/notification-dialog-styles.css">
+    <link rel="stylesheet" href="please-wait/please-wait.css">
+    <link rel="stylesheet" href="css/srms.css">
+    <script defer src="please-wait/please-wait.js"></script>
+    <script defer src="Notification-Dialog/functions/notification-dialog-functions.js"></script>
+    <script defer src="js/jspdf.min.js"></script>
+    <script defer src="js/jspdf.plugin.autotable.min.js"></script>
+    <script defer src="js/fonts/Quardratic.js"></script>
+    <script defer src="js/fonts/Poppins-Bold-normal.js"></script>
+    <script defer src="js/fonts/Poppins-Regular-normal.js"></script>
+    <script defer src="js/fonts/Nunito-Bold-normal.js"></script>
+    <script defer src="js/fonts/Nunito-Regular-normal.js"></script>
+    <script defer src="js/fonts/JRecursive.js"></script>
+    <script defer src="js/image URIs/school-address-uri.js"></script>
+    <script defer src="js/image URIs/transparent-logo-uri.js"></script>
+    <script defer src="bundles/parent/parent.js"></script>
+    <title>Salsabeel Islamic School</title>
+</head>
+<body>
+    <div class="please-wait-overlay">
+        <p class="please-wait-text">Please wait...</p>
+    </div>
+    <header>
+        <p class="head-text">Dashboard</p>
+        <i class="fas fa-bars menu-icon"></i>
+    </header>
+    <div class="dashboard-content">
+        <div class="left-side-content">
+            <i class="fas fa-times icon close-side-options"></i>
+            <div class="side-head">
+                <center>
+                    <i class="fas fa-user user-icon"></i>
+                    <p class="user-text"><%= parent.toUpperCase() %></p>
+                </center>
+            </div>
+            <%- include('partials/parent/menu.ejs') %>
+        </div>
+        <div class="right-side-content">
+            <div class="side-heading">
+                <p class="heading-text">Welcome to your dashboard! Let's get started.</p>
+                <p class="description-text">Click the bars icon on the top and choose any of the available options.</p>
+            </div>
+            <%- include('partials/parent/calendar.ejs') %>
+            <%- include('partials/parent/examinations.ejs') %>
+            <%- include('partials/parent/tests.ejs') %>
+            <%- include('partials/parent/children.ejs') %>
+            <%- include('partials/parent/receipts.ejs') %>
+            <%- include('partials/parent/messages.ejs') %>
+        </div>
+    </div>
+</body>
+</html>

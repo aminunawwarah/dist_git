@@ -1,0 +1,67 @@
+{
+	"studentName": "usman hassan",
+	"examinationYear": "2024-2025",
+	"examinationTerm": "First Term",
+	"vacationDate": "01-December-2025",
+	"resumptionDate": "31-December-2025",
+	"selectedSubjects": [
+		"Arabic",
+		"Creative Art",
+		"English Language",
+		"Hadith",
+		"Handwriting",
+		"Mathematics",
+		"Phonics",
+		"Quantitative Reasoning",
+		"Verbal Aptitude"
+	],
+	"testScores": [
+		12,
+		14,
+		12,
+		11,
+		17,
+		18,
+		9,
+		7,
+		16
+	],
+	"examScores": [
+		52,
+		47,
+		55,
+		52,
+		57,
+		53,
+		55,
+		54,
+		53
+	],
+	"totalScores": [
+		64,
+		61,
+		67,
+		63,
+		74,
+		71,
+		64,
+		61,
+		69
+	],
+	"grades": [
+		"B",
+		"B",
+		"B",
+		"B",
+		"A",
+		"A",
+		"B",
+		"B",
+		"B"
+	],
+	"average": "66.00",
+	"total": 594,
+	"headComment": "An excellent performance. Keep it up. Put more efforts next term.",
+	"numberOfStudents": 1,
+	"position": 1
+}

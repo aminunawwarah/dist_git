@@ -1,0 +1,66 @@
+<div class="form-section examination-option">
+    <p class="form-title">View Examination</p>
+    <% if (classStudents.length < 1) { %>
+        <p class="description-text">No result is available.</p>
+    <% } else { %>
+        <div>
+            <p class="description-text">Available names</p>
+            <select id="view-result-student-names">
+                <% classStudents.forEach(studentName => { %>
+                    <option><%= studentName %></option>
+                <% }) %>
+            </select>
+        </div>
+        <div>
+            <p class="description-text">Academic session</p>
+            <select id="view-result-academic-session">
+                <option>2024-2025</option>
+                <option>2025-2026</option>
+                <option>2026-2027</option>
+                <option>2027-2028</option>
+            </select>
+        </div>
+        <div>
+            <p class="description-text">Academic term</p>
+            <select id="view-result-academic-term">
+                <option>First Term</option>
+                <option>Second Term</option>
+                <option>Third Term</option>
+            </select>
+        </div>
+        <button id="view-fetch-result">Fetch Result</button>
+        <div class="view-result-area">
+            <p class="form-title">Basic Information</p>
+            <div>
+                <p class="description-text">Student name: <b style="text-transform: capitalize;" class="view-student-name-text description-text"></b></p>
+                <p class="description-text">Academic session: <b class="view-academic-session-text description-text"></b></p>
+                <p class="description-text">Academic term: <b class="view-academic-term-text description-text"></b></p>
+            </div>
+            <p class="form-title">Subjects and Scores</p>
+            <div class="view-examination-subjects-area">
+                <table class="view-scores-table">
+                    <thead>
+                        <th>Subject</th>
+                        <th>CA Score</th>
+                        <th>Exam Score</th>
+                        <th>Total Score</th>
+                        <th>Grade</th>
+                    </thead>
+                    <tbody id="view-scores-table-body">
+                        
+                    </tbody>
+                </table>
+                <div class="view-scores-boxes">
+
+                </div>
+            </div>
+            <p class="form-title">Summary</p>
+            <div>
+                <p class="description-text">Total score: <b class="total-score-text description-text"></b></p>
+                <p class="description-text">Average: <b class="average-text description-text"></b></p>
+                <p class="description-text">Position: <b class="position-text description-text"></b></p>
+            </div>
+            <button id="download-result-button">Download</button>
+        </div>
+    <% } %>
+</div>

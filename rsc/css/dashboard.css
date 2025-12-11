@@ -1,0 +1,566 @@
+@keyframes appear {
+    0% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Poppins, Verdana;
+    font-size: 19px;
+}
+
+:root {
+    --primary-color: #FFBB00;
+    --secondary-color: #FFFFFF;
+    --tertiary-color: #360955;
+    --dark-overlay: #000000E8;
+    --transition: 0.5s ease all;
+    --border-radius: 0.5rem;
+    --border: 1px solid var(--primary-color);
+}
+
+::selection {
+    background: var(--primary-color);
+    color: var(--secondary-color);
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5rem 1rem;
+    background: var(--primary-color);
+    position: fixed;
+    z-index: 1;
+    width: 100vw;
+}
+
+button,
+input,
+select,
+textarea {
+    outline: none;
+    border: var(--border);
+    border-radius: var(--border-radius);
+    font-size: 0.8rem;
+    font-family: Poppins, Verdana;
+    padding: 0.3rem;
+    background: none;
+    width: 100%;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+td, tr {
+    padding: 0.5rem;
+}
+
+textarea {
+    border: 1px solid var(--tertiary-color);
+    resize: none;
+    width: 100%;
+    height: 10rem;
+    color: var(--tertiary-color);
+}
+
+button {
+    transition: var(--transition);
+    background: var(--primary-color);
+    color: var(--secondary-color);
+    cursor: pointer;
+}
+
+button:hover {
+    background: var(--secondary-color);
+    color: var(--primary-color);
+}
+
+input,
+select {
+    border-radius: 0;
+    border: none;
+    background: none;
+    width: 100%;
+    border-bottom: 1px solid var(--tertiary-color);
+    color: var(--tertiary-color);
+}
+
+.head-text {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--secondary-color);
+}
+
+.icon,
+.menu-icon {
+    font-size: 1.3rem;
+    width: 2.3rem;
+    height: 2.3rem;
+    border-radius: 5px;
+    border: var(--border);
+    color: var(--secondary-color);
+    background: var(--primary-color);
+    padding: 0.5rem;
+    text-align: center;
+    transition: var(--transition);
+    cursor: pointer;
+}
+
+.icon:hover {
+    background: var(--secondary-color);
+    color: var(--primary-color);
+}
+
+.menu-icon {
+    background: none;
+    color: var(--secondary-color);
+}
+
+.menu-icon:hover {
+    background: var(--secondary-color);
+    color: var(--primary-color);
+}
+
+.dashboard-content {
+    padding-top: 3rem;
+    display: flex;
+    justify-content: center;
+}
+
+.left-side-content {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    padding: 1.5rem 1rem;
+    background: #FFBB00DD;
+    width: 19rem;
+    height: 100vh;
+    opacity: 0;
+    transition: var(--transition);
+}
+
+.side-head {
+    margin-bottom: 1.5rem;
+}
+
+.user-icon {
+    color: var(--secondary-color);
+    font-size: 5rem;
+}
+
+.user-text {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: var(--secondary-color);
+}
+
+.left-option {
+    color: var(--secondary-color);
+    padding: 0.5rem 1rem;
+    transition: var(--transition);
+    border-radius: var(--border-radius);
+    cursor: pointer;
+    display: flex;
+    column-gap: 1rem;
+}
+
+.option-icon {
+    align-self: center;
+    font-size: 1.3rem;
+    text-align: center;
+    width: 1.5rem;
+}
+
+.left-option:hover {
+    background: var(--secondary-color);
+    color: var(--primary-color);
+    padding-left: 2rem;
+}
+
+.right-side-content {
+    width: 60rem;
+    padding: 1rem;
+}
+.close-side-options {
+    visibility: hidden;
+    position: fixed;
+    top: 1rem;
+    right: 1rem;
+}
+
+.detail-box {
+    padding: 1rem;
+    border-radius: var(--border-radius);
+    position: relative;
+    display: none;
+    background: #e4e4e4;
+    animation: appear 0.5s ease;
+}
+
+form,
+.content,
+.classes,
+.class-information {
+    display: flex;
+    flex-direction: column;
+    row-gap: 1rem;
+    animation: appear ease 0.5s;
+}
+
+.class-information {
+    display: none;
+}
+
+.box-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+    font-family: Quardratic, Verdana;
+    color: var(--tertiary-color);
+    margin-bottom: 1rem;
+}
+
+.close-detail-box,
+.close-assessment-box,
+.close-update-assessment-box,
+.close-assessment-information {
+    position: absolute;
+    top: 0.5rem;
+    right: 1rem;
+}
+
+.side-heading {
+    animation: appear 0.5s ease;
+}
+
+.heading-text {
+    font-family: Quardratic, Poppins, Verdana;
+    font-size: 1.8rem;
+    color: var(--primary-color);
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.description-text,
+.detail,
+.child-info {
+    font-family: Poppins;
+    font-size: 1rem;
+    color: var(--tertiary-color);
+}
+
+.children,
+.class-students,
+.best-students,
+.files {
+    display: flex;
+    flex-direction: column;
+    row-gap: 1rem;
+}
+
+.child,
+.student-information-box,
+.class-student-information-box,
+.best-student {
+    background: #C0C0C0;
+    border-radius: var(--border-radius);
+    padding: 1rem;
+}
+
+.student-information-box,
+.user-information-box {
+    display: none;
+}
+
+.child button, .detail-box i {
+    background: var(--tertiary-color);
+    border: 1px solid var(--tertiary-color);
+}
+
+.child button:hover,
+.detail-box i:hover {
+    background: var(--secondary-color);
+    color: var(--tertiary-color);
+}
+
+.child-info {
+    font-weight: bold;
+}
+
+.student-name,
+.username-info {
+    text-transform: capitalize;
+}
+
+.detail {
+    font-weight: normal;
+    color: #280666;
+}
+
+.dashboard-welcome {
+    margin-bottom: 1rem;
+}
+
+.field-section-title {
+    color: var(--tertiary-color);
+}
+
+.payment-reciept {
+    width: 100%;
+    margin-top: 1rem;
+}
+
+.field-section,
+.transaction-details,
+.school-fees-details,
+.records,
+.message,
+.member {
+    display: flex;
+    flex-direction: column;
+    row-gap: 1rem;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    background: #D0D0D0;
+}
+
+.field-section {
+    padding: 0;
+    background: none;
+}
+
+.form-title,
+.info-title {
+    font-family: Quardratic, Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 1.5rem;
+    text-align: center;
+    color: var(--tertiary-color);
+}
+
+.info-title {
+    font-size: 1.2rem;
+    text-transform: capitalize;
+}
+
+.messages,
+.exam-files,
+.record-data,
+.best-students-area,
+.receipts {
+    display: flex;
+    flex-direction: column;
+    row-gap: 1rem;
+}
+.message,
+.member {
+    background: #C0C0C0;
+}
+
+.transaction-details,
+.school-fees-details,
+.best-students-area,
+.children-receipts,
+.records {
+    display: none;
+}
+
+.message-date,
+.field-section label {
+    color: var(--tertiary-color);
+}
+
+.message-date,
+.message-content {
+    font-family: Quardratic, Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.exam-file-link,
+.receipt-file-link,
+.class-box {
+    display: flex;
+    width: 100%;
+    padding: 1rem 0.5rem;
+    text-decoration: none;
+    color: var(--secondary-color);
+    background: var(--tertiary-color);
+    border: 1px solid var(--tertiary-color);
+    border-radius: var(--border-radius);
+    column-gap: 1rem;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.exam-file-link:hover,
+.receipt-file-link:hover,
+.class-box:hover {
+    color: var(--tertiary-color);
+    background: var(--secondary-color);
+}
+
+.receipt-file-link p,
+.exam-file-link p,
+.class-box p {
+    align-self: center;
+}
+
+.file-icon {
+    font-size: 2.5rem;
+}
+
+.delete-record-button {
+    background: #FF0000;
+    border: 1px solid #FF0000;
+}
+
+.delete-record-button:hover {
+    color: #FF0000;
+    background: var(--secondary-color);
+}
+
+.school-fees-information {
+    display: none;
+}
+
+.update-parent-information-area,
+.update-staff-information-area {
+    display: none;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.form-section {
+    display: flex;
+    flex-direction: column;
+    row-gap: 1rem;
+}
+
+.form-section {
+    display: none;
+    animation: appear 0.5s ease;
+}
+
+@media screen and (max-width: 700px) {
+    .right-side-content {
+        width: 100%;
+    }
+
+    .heading-text {
+        font-size: 1.5rem;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    label,
+    input,
+    .description-text,
+    .detail,
+    .child-info {
+      font-size: 0.8rem;
+    }
+
+    .heading-text {
+      font-size: 1.4rem
+    }
+
+    .left-side-content {
+        width: 100vw;
+    }
+
+    .field-section {
+      background: none;
+      padding: 0;
+    }
+
+    .close-side-options {
+       visibility: visible;
+    }
+
+    .right-side-content {
+        padding: 1rem;
+    }
+
+    .icon {
+        width: 1.5rem;
+        height: 1.5rem;
+        font-size: 1rem;
+        padding: 0.2rem;
+    }
+
+    .box-title,
+    .form-title {
+        font-size: 1.3rem;
+    }
+}
+
+@media screen and (max-width: 500px) {
+    * {
+        font-size: 17.5px;
+    }
+
+    button,
+    input,
+    select,
+    textarea,
+    label {
+      font-size: 0.7rem;
+    }
+
+    .heading-text {
+      font-size: 1.2rem
+    }
+
+    .right-side-content {
+      padding: 0.8rem;
+    }
+
+    .file-icon {
+        font-size: 1.6rem;
+    }
+
+    .description-text,
+    .detail,
+    .child-info
+    .option-text {
+      font-size: 0.8rem;
+    }
+
+    .form-title {
+        font-size: 1.2rem;
+    }
+
+    .option-icon {
+        font-size: 1.1rem;
+        width: 1.2rem;
+    }
+
+    .receipt-file-link p,
+    .exam-file-link p,
+    .class-box p {
+        font-size: 0.9rem;
+    }
+
+    .file-icon {
+        font-size: 2rem;
+    }
+
+    .class-student-information-box {
+      padding: 0.6rem;
+    }
+
+    .detail-box {
+      padding: 0;
+      background: none;
+    }
+
+    .close-detail-box {
+        top: 0.3rem;
+    }
+}

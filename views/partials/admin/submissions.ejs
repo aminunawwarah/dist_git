@@ -1,0 +1,77 @@
+<div class="detail-box">
+    <i class="fas fa-times icon close-detail-box"></i>
+    <p class="box-title">Submissions</p>
+    <div class="content">
+        <p class="description-text">Welcome to the Submission Section. In here, you can submit documents, or see what others have
+        submitted. Make sure you follow the provided guidelines carefully to ensure your documents have been submitted correctly.
+        </p>
+        <div class="field-section">
+            <p class="form-title">Upload a File</p>
+            <div>
+                <form id="projects-form" action="upload_projects" method="POST" enctype="multipart/form-data">
+                    <label for="projects-field">Choose the file to upload</label>
+                    <input id="projects-field" type="file">
+                    <label for="file-type">Select the file type</label>
+                    <select id="file-type" value="JS">
+                        <option>JS</option>
+                        <option>EJS</option>
+                        <option>CSS</option>
+                        <option>Server</option>
+                        <option>Module</option>
+                        <option>Image</option>
+                        <option>School Fees</option>
+                    </select>
+                    <button>Submit File</button>
+                </form>
+            </div>
+        </div>
+        <div class="field-section">
+            <p class="form-title">Delete All Files</p>
+            <button class="delete-all-files">Delete All Files</button>
+        </div>
+        <div class="field-section">
+            <p class="form-title">Submitted Exam Files</p>
+            <div>
+                <div class="exam-files">
+                    <% if (examFiles.length < 1) { %>
+                        <p class="description-text">No questions were submitted.</p>
+                    <% } else {
+                        examFiles.forEach(exam => { %>
+                            <a class="exam-file-link" <%= `href=submissions/questions/${exam}` %>>
+                                <p class="fas fa-file file-icon"></p>
+                                <p><%= exam %></p>
+                            </a>
+                        <% })
+                     } %>
+                </div>
+            </div>
+        </div>
+        <div class="field-section">
+            <p class="form-title">Change Admission Status</p>
+            <div>
+                <label for="admission-status-field">Select the admission status</label><br>
+                <select id="admission-status-field" value="In progress">
+                    <option>In progress</option>
+                    <option>Closed</option>
+                </select>
+                <div>
+                    <label for="admission-closing-date">Provide the admission closing date</label><br>
+                    <input id="admission-closing-date" type="date">
+                </div>
+            </div>
+            <button class="update-admission-status">Update</button>
+        </div>
+        <div class="field-section">
+            <p class="form-title">Change Results Access</p>
+            <button class="results-access-permission">Alter</button>
+        </div>
+        <div class="field-section">
+            <p class="form-title">Download Database</p>
+            <button class="download-database-button">Download</button>
+        </div>
+        <div class="field-section">
+          <p class="form-title">Delete Receipts</p>
+            <button class="delete-receipt-button">Delete</button>
+        </div>
+    </div>
+</div>

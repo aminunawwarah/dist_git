@@ -1,0 +1,15 @@
+<div class="field-section users-management-option">
+    <p class="form-title">View User Information</p>
+    <div>
+        <label for="view-username-field">Select the username</label>
+        <select id="view-username-field">
+            <% users.forEach(user => { %>
+                <option><%= user %></option>
+            <% }) %>
+        </select>
+    </div>
+    <button class="view-user-information-button">View Information</button>
+    <div class="user-information-box">
+        <div class="about-user"></div>
+    </div>
+</div>

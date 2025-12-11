@@ -1,0 +1,68 @@
+<div class="form-section test-option">
+    <p class="form-title">Process Test</p>
+    <% if (classStudents.length < 1 || classSubjects.length < 1) { %>
+        <p class="description-text">You cannot process a new test because either no student is registered in the class 
+        or there are no subjects available for the class.</p>
+    <% } else { %>
+        <div>
+            <label>Student class</label><br>
+            <input type="text" id="process-test-class-list" value="<%= staffClass %>" readonly>
+        </div>
+        <div class="process-test-area" style="display: flex;">
+            <p class="form-title">Basic Information</p>
+            <div>
+                <p class="description-text">Student name</p>
+                <select id="process-test-student-name">
+                    <% classStudents.forEach(student => { %>
+                        <option><%= student %></option>
+                    <% }) %>
+                </select>
+            </div>
+            <div>
+                <p class="description-text">Academic session</p>
+                <select id="process-test-academic-session">
+                    <option>2024-2025</option>
+                    <option>2025-2026</option>
+                    <option>2026-2027</option>
+                    <option>2027-2028</option>
+                    <option>2028-2029</option>
+                </select>
+            </div>
+            <div>
+                <p class="description-text">Academic term</p>
+                <select id="process-test-academic-term">
+                    <option>First Term</option>
+                    <option>Second Term</option>
+                    <option>Third Term</option>
+                </select>
+            </div>
+            <div>
+                <p class="description-text">Select the assessment</p>
+                <select id="process-test-assessment-type">
+                    <option>First CA</option>
+                    <option>Second CA</option>
+                </select>
+            </div>
+    
+            <p class="form-title">Subjects and Scores</p>
+            <div class="process-test-subjects">
+                <% classSubjects.forEach(sub => { %>
+                    <div>
+                        <label>Score for <b class="description-text process-test-subject"><%= sub %></b>:</label><br>
+                        <input class="process-test-score" type="number" placeholder="Score for <%= sub %> examination...">
+                    </div>
+                <% }) %>
+            </div>
+            <p class="form-title">Project</p>
+            <div>
+                <label for="process-project-title">Project title</label><br>
+                <input type="text" id="process-project-title" placeholder="The project title...">
+            </div>
+            <div>
+                <label for="process-project-score">Project score</label><br>
+                <input type="number" id="process-project-score" placeholder="The project score...">
+            </div>
+            <button id="upload-test-button">Upload Test</button>
+        </div>
+    <% } %>
+</div>

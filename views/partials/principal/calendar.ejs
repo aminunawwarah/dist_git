@@ -1,0 +1,36 @@
+<div class="detail-box">
+    <i class="fas fa-times icon close-detail-box"></i>
+    <p class="box-title">Calendar</p>
+    <div class="content">
+        <a href="submissions/calendar/general_calendar.pdf" target="_blank">
+            <button style="width: 100%;" class="view-calendar-button">View General Calendar</button>
+        </a>
+        <a href="submissions/calendar/staff_calendar.pdf" target="_blank">
+            <button style="width: 100%;" class="view-calendar-button">View Staff Calendar</button>
+        </a>
+        <div class="field-section">
+            <p class="form-title">Upload General Calendar</p>
+            <form id="general-calendar-form" action="upload_calendar" method="POST" enctype="multipart/form-data">
+                <label for="general-calendar-field">Select the calendar file</label>
+                <input id="general-calendar-field" type="file" accept=".pdf">
+                <button>Upload Calendar</button>
+            </form>
+        </div>
+        <div class="field-section">
+            <p class="form-title">Upload Staff Calendar</p>
+            <form action="upload_staff_calendar" id="staff-calendar-form" method="POST" enctype="multipart/form-data">
+                <label for="staff-calendar-field">Select the calendar file</label>
+                <input id="staff-calendar-field" type="file" accept=".pdf">
+                <button>Upload Calendar</button>
+            </form>
+        </div>
+        <div class="field-section">
+            <p class="form-title">Upload School Fees Breakdown</p>
+            <form action="upload_school_fees_breakdown" id="school-fees-breakdown-form" method="POST" enctype="multipart/form-data">
+                <label for="school-fees-breakdown-file">Select the file</label>
+                <input id="school-fees-breakdown-file" type="file" accept=".pdf">
+                <button>Upload School Fees Breakdown</button>
+            </form>
+        </div>
+    </div>
+</div>

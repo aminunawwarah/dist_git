@@ -1,0 +1,100 @@
+.create-timetable-rows,
+.timetable-boxes {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 0.5rem;
+}
+.create-timetable-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 0.5rem;
+    background: #CACACA;
+    overflow-x: auto;
+    width: auto;
+}
+
+.timetable-textarea[placeholder='Period Time'],
+.timetable-textarea[readonly] {
+    height: 3rem;
+}
+
+.timetable-textarea,
+.update-timetable-textarea {
+    width: 6rem;
+    height: 4rem;
+    border: none;
+}
+
+.timetable-cell {
+    width: 4.5rem;
+    height: 3.5rem;
+    font-size: 0.9rem;
+}
+
+.view-timetable-rows,
+.timetable-box {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    width: 100%;
+    background: #999999;
+}
+
+.view-timetable-row {
+    padding: 0.5rem;
+    display: grid; 
+    justify-content: space-between;
+}
+
+.view-timetable-row:nth-of-type(even) {
+    background: #C7C7C7;
+}
+
+.week-day-cell,
+.subject-cell {
+    align-items: center;
+    display: flex;
+}
+
+.center-cell {
+    text-align: center;
+}
+
+.subject-cell {
+    justify-content: center;
+}
+
+.timetable-boxes,
+.timetable-box {
+    gap: 1rem;
+    padding: 0;
+}
+
+.timetable-box {
+    padding: 0.5rem;
+    border-radius: 0.4rem;
+}
+
+.timetable-box-title {
+    font-weight: bold;
+    text-align: center;
+}
+
+.view-timetable-boxes-area {
+    display: none;
+}
+ 
+@media screen and (max-width: 800px) {
+    .view-timetable-area {
+        display: none;
+    }
+
+    .view-timetable-boxes-area {
+        display: flex;
+    }
+
+    .timetable-box {
+        gap: 0.6rem;
+    }
+}

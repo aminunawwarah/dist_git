@@ -1,0 +1,44 @@
+[
+	{
+		"username": "proprietor",
+		"password": "salsabeel@proprietor196",
+		"type": "proprietor"
+	},
+	{
+		"username": "principal",
+		"password": "principal258@salsabeel",
+		"type": "principal"
+	},
+	{
+		"username": "head teacher",
+		"password": "salsabeel305head@teacher",
+		"type": "head teacher"
+	},
+	{
+		"username": "administrator",
+		"password": "12345678Ff",
+		"type": "administrator"
+	},
+	{
+		"username": "finance",
+		"password": "officer335@finance",
+		"type": "finance"
+	},
+	{
+		"username": "zainab anas",
+		"email": "zainabanas@mail.com",
+		"password": "1234",
+		"phone": "12345678910",
+		"staffClass": "Pre-nursery",
+		"address": "Kansar South",
+		"type": "staff"
+	},
+	{
+		"username": "faisal umar",
+		"password": "12345",
+		"email": "faisal@noor.com",
+		"phone": "12345678910",
+		"address": "Kansar South",
+		"type": "parents"
+	}
+]

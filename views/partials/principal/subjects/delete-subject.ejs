@@ -1,0 +1,12 @@
+<div class="form-section subject-option">
+    <p class="form-title">Delete Subjects</p>
+    <div>
+        <p class="description-text">Subject to delete</p>
+        <select id="subject-to-delete">
+            <% allSubjects.forEach(subject => { %>
+                <option><%= subject %></option>
+            <% }) %>
+        </select>
+    </div>
+    <button id="delete-subject-button">Delete Subject</button>
+</div>

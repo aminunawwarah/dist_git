@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/font-families.css">
+    <link rel="stylesheet" href="Notification-Dialog/styles/font-families.css">
+    <link rel="stylesheet" href="Notification-Dialog/styles/notification-dialog-styles.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="please-wait/please-wait.css">
+    <link rel="stylesheet" href="css/css/all.css">
+    <script defer src="please-wait/please-wait.js"></script>
+    <script defer src="Notification-Dialog/functions/notification-dialog-functions.js"></script>
+    <script defer src="js/jspdf.min.js"></script>
+    <script defer src="js/image URIs/school-address-uri.js"></script>
+    <script defer src="js/image URIs/transparent-logo-uri.js"></script>
+    <script defer src="bundles/admin/admin.js"></script>
+    <title>Salsabeel Islamic School</title>
+</head>
+<body>
+    <div class="please-wait-overlay">
+        <p class="please-wait-text">Please wait...</p>
+    </div>
+    <header>
+        <p class="head-text">Dashboard</p>
+        <i class="fas fa-bars menu-icon"></i>
+    </header>
+    <div class="dashboard-content">
+        <%- include('partials/admin/menu.ejs') %>
+        <div class="right-side-content">
+            <div class="side-heading">
+                <p class="heading-text">Welcome to your dashboard! Let's get started.</p>
+                <p class="description-text dashboard-welcome">Click the bars icon on the top and choose any of the available options.</p>
+            </div>
+            <%- include('partials/admin/submissions.ejs') %>
+        </div>
+    </div>
+</body>
+</html>
